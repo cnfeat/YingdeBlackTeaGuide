@@ -1,0 +1,57 @@
+/* 老页联动专用附加样式（仅新增类名，不覆盖老页原有版式） */
+:root { --reader-fs: 16.5px; }
+.notice-2012 {
+  background: #FFF8E8; border: 1px solid #F3DFB5; border-left: 4px solid #D4922A;
+  border-radius: 10px; padding: 14px 16px; margin: 16px 0; font-size: 13.5px; color: #6B5326; line-height: 1.75;
+}
+.notice-2012 strong { color: #8A5A00; }
+.prose-book {
+  background: #FFFFFF; border: 1px solid #F0E0E0; border-radius: 12px;
+  padding: 22px 20px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(61,43,31,0.04);
+}
+.prose-book h3.book-h3 {
+  font-size: 17.5px; font-weight: 700; color: #3D2B1F; margin: 22px 0 10px;
+  padding-left: 10px; border-left: 4px solid #C90314; line-height: 1.45; scroll-margin-top: 76px;
+}
+.prose-book h4.book-h4 { font-size: 16px; font-weight: 700; color: #3D2B1F; margin: 18px 0 8px; }
+.prose-book p.book-p {
+  font-size: var(--reader-fs); line-height: 1.95; color: #3D2B1F;
+  text-align: justify; text-indent: 2em; margin-bottom: 12px;
+}
+.prose-book p.book-p:last-child { margin-bottom: 0; }
+.ref-link { color: #C90314; text-decoration: none; border-bottom: 1px dotted #C90314; }
+.ref-link:hover { text-decoration: underline; }
+.poem-book {
+  background: #FDF8F2; border: 1px dashed #EAD8C0; border-radius: 10px;
+  padding: 14px 12px; margin: 12px auto 16px; max-width: 560px; text-align: center;
+}
+.poem-book-line { font-size: var(--reader-fs); line-height: 1.95; color: #3D2B1F; text-indent: 0; letter-spacing: 1px; }
+.poem-book-zhi { font-weight: 700; color: #C90314; margin: 6px 0 4px; letter-spacing: 0; }
+.poem-book-title { text-align: center; font-weight: 700; font-size: 16px; color: #C90314; margin: 16px 0 8px; }
+.fig-book { background: #fff; border: 1px solid #F0E0E0; border-radius: 12px; padding: 12px; margin: 18px auto; }
+.fig-book-row { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.fig-book.cols-2 .fig-book-row, .fig-book.cols-4 .fig-book-row { grid-template-columns: repeat(2, 1fr); }
+.fig-book-item { margin: 0; text-align: center; }
+.fig-book-item img { width: 100%; height: auto; display: block; border-radius: 8px; cursor: zoom-in; background: #faf5f0; }
+.fig-book-cap { font-size: 12.5px; color: #8B7355; margin-top: 7px; line-height: 1.5; text-align: center; }
+.fig-book-gcap { font-weight: 600; font-size: 13px; color: #8B7355; margin-top: 10px; text-align: center; }
+.legacy-link-card {
+  background: #FFFFFF; border: 1px solid #F0E0E0; border-radius: 12px; padding: 18px 20px; margin: 16px 0;
+}
+.legacy-link-card h3 { font-size: 16px; color: #C90314; margin-bottom: 8px; }
+.legacy-link-card p { font-size: 14px; color: #8B7355; margin-bottom: 8px; }
+.legacy-link-card .lk-row { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; }
+.lightbox-overlay {
+  position: fixed; inset: 0; background: rgba(20, 12, 10, 0.9); z-index: 9999;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px;
+}
+.lightbox-overlay[hidden] { display: none; }
+.lightbox-overlay img { max-width: 96vw; max-height: 84vh; object-fit: contain; border-radius: 6px; background: #fff; }
+.lightbox-caption { color: #F5E8E8; font-size: 14px; margin-top: 12px; text-align: center; max-width: 92vw; }
+.lightbox-close { position: absolute; top: 14px; right: 18px; background: rgba(255,255,255,0.15); color: #fff; border: none; font-size: 24px; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; }
+@media (max-width: 560px) {
+  .fig-book.cols-2 .fig-book-row, .fig-book.cols-4 .fig-book-row { grid-template-columns: 1fr; }
+  .prose-book { padding: 16px 15px; }
+}
+
+.fig-book-item .lightbox-link { display: block; }
