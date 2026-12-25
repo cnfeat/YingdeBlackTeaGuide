@@ -4,16 +4,16 @@
 <head><meta content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'" http-equiv="Content-Security-Policy"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>英造社文创 | 英德本土原创文化创意产品 · 英造社</title>
-<meta content="英造社——英德首家本土原创文化创意品牌。英石文创、红茶礼盒、非遗手作、城市IP周边……把英德文化带回家。" name="description"/>
-<meta content="英造社,英德文创,英石文创,英德红茶礼盒,英德手信,英德非遗,英德伴手礼,英德文化产品" name="keywords"/>
+<title>英造社文创：英德本土原创品牌与风物手信选购指南 · 英造社</title>
+<meta content="英造社是主理人英德美食猫创立的英德本土文创品牌。以国家级非遗英石技艺、英红九号红茶与峰林山水为灵感，附红茶、英石、西牛笋干、九龙腐竹四大伴手礼选购指南。" name="description"/>
+<meta content="英造社,英造社文创,英德文创,英德伴手礼,英德手信,英石文创,英红九号礼盒,英德美食猫" name="keywords"/>
 <meta content="英造社" name="author"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://yingzaoshe.cn/creative/" rel="canonical"/>
 <!-- Open Graph -->
 <meta content="article" property="og:type"/>
-<meta content="英造社文创 | 英德本土原创文化产品" property="og:title"/>
-<meta content="英德首家本土文创品牌，英石文创、红茶礼盒、非遗手作、城市IP周边。" property="og:description"/>
+<meta content="英造社文创：英德本土原创品牌与风物手信选购指南 · 英造社" property="og:title"/>
+<meta content="英造社是主理人英德美食猫创立的英德本土文创品牌。以国家级非遗英石技艺、英红九号红茶与峰林山水为灵感，附红茶、英石、西牛笋干、九龙腐竹四大伴手礼选购指南。" property="og:description"/>
 <meta content="https://yingzaoshe.cn/creative/" property="og:url"/>
 <meta content="英造社" property="og:site_name"/>
 <meta content="zh_CN" property="og:locale"/>
@@ -22,169 +22,502 @@
 <meta content="630" property="og:image:height"/>
 <meta content="image/png" property="og:image:type"/>
 <meta content="英造社 - 英德文旅生活指南" property="og:image:alt"/>
-<!-- Twitter Card -->
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="英造社文创 | 英德本土原创文化产品" name="twitter:title"/>
-<meta content="把英德文化带回家。" name="twitter:description"/>
-<!-- Baidu -->
-<!-- Google Search Console -->
+<!-- Favicon -->
+<link href="/favicon_logosc/favicon.ico" rel="icon" type="image/x-icon"/>
+<link href="/favicon_logosc/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/favicon_logosc/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon_logosc/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<!-- Theme -->
+<meta content="#C90314" name="theme-color"/>
+<!-- Structured Data -->
+<style>
+:root {
+  --bg: #FFFAFA;
+  --card: #FFFFFF;
+  --text: #3D2B1F;
+  --text2: #8B7355;
+  --text3: #B8A088;
+  --accent: #C90314;
+  --accent-light: #E05050;
+  --gold: #D46070;
+  --gold-light: #FFF0F0;
+  --border: #F0E0E0;
+  --green: #5B8C5A;
+  --green-bg: #EDF5EC;
+  --amber: #D4922A;
+  --amber-bg: #FFF8E8;
+  --blue: #4A90A4;
+  --blue-bg: #E8F4F8;
+  --purple: #8B5A9F;
+  --purple-bg: #F5EEF8;
+  --radius: 12px;
+  --shadow: 0 1px 3px rgba(61,43,31,0.04);
+  --shadow-md: 0 2px 8px rgba(61,43,31,0.06);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ===== NAV ===== */
+.top-nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  background: rgba(255,250,250,0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  z-index: 100;
+  padding: 10px 0;
+}
+.nav-inner {
+  max-width: 680px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 16px;
+}
+.nav-logo {
+  font-size: 18px; font-weight: 600; color: var(--accent);
+  text-decoration: none;
+}
+.nav-back {
+  font-size: 14px; color: var(--text2);
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 20px;
+  transition: all 0.2s;
+}
+.nav-back:hover {
+  background: var(--gold-light); color: var(--accent);
+}
+
+/* ===== HERO ===== */
+.hero {
+  padding: 80px 0 40px;
+  text-align: center;
+}
+.hero-icon { font-size: 48px; margin-bottom: 12px; }
+.hero h1 {
+  font-size: 30px; font-weight: 700;
+  color: var(--accent); margin-bottom: 8px;
+}
+.hero .subtitle {
+  font-size: 16px; color: var(--text2);
+  margin-bottom: 20px;
+}
+.hero-badges {
+  display: flex; justify-content: center; gap: 10px;
+  flex-wrap: wrap;
+}
+.hero-badge {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 20px; padding: 5px 12px;
+  font-size: 13px; color: var(--text2);
+}
+
+/* ===== QUICK NAV ===== */
+.quick-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.quick-nav a {
+  display: inline-block;
+  padding: 6px 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 13px;
+  color: var(--text2);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.quick-nav a:hover {
+  background: var(--gold-light);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ===== SECTION ===== */
+.section {
+  padding: 32px 0;
+}
+.section-title {
+  font-size: 22px; font-weight: 700;
+  color: var(--accent); margin-bottom: 8px;
+  display: flex; align-items: center; gap: 8px;
+}
+.section-title .dot {
+  width: 8px; height: 8px;
+  border-radius: 50%; background: var(--accent); flex-shrink: 0;
+}
+.section-desc {
+  font-size: 15px; color: var(--text2);
+  margin-bottom: 20px;
+}
+
+/* ===== TRANSPORT TABLE ===== */
+.transport-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 14px;
+}
+.transport-table th,
+.transport-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.transport-table th {
+  background: var(--gold-light);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 13px;
+}
+.transport-table td {
+  color: var(--text2);
+}
+.transport-table tr:hover td {
+  background: var(--bg);
+}
+
+/* ===== ROUTE CARD ===== */
+.route-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 12px;
+}
+.route-card h3 {
+  font-size: 17px; font-weight: 600;
+  color: var(--text); margin-bottom: 8px;
+}
+.route-card .route-tag {
+  display: inline-block;
+  font-size: 12px; padding: 3px 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.route-tag-1d { background: var(--blue-bg); color: var(--blue); }
+.route-tag-2d { background: var(--amber-bg); color: var(--amber); }
+.route-tag-3d { background: var(--gold-light); color: var(--accent); }
+.route-card p {
+  font-size: 15px; color: var(--text2);
+  line-height: 1.7;
+}
+.route-card .route-stops {
+  display: flex; flex-wrap: wrap;
+  gap: 6px; margin-top: 10px;
+}
+.route-card .route-stop {
+  font-size: 13px; padding: 4px 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  color: var(--text2);
+}
+
+/* ===== SEASON CARD ===== */
+.season-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+.season-card h3 {
+  font-size: 18px; font-weight: 600;
+  color: var(--text); margin-bottom: 8px;
+}
+.season-card .season-tag {
+  display: inline-block;
+  font-size: 11px; padding: 2px 8px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.season-card p {
+  font-size: 15px; color: var(--text2);
+  line-height: 1.7;
+}
+.season-card ul {
+  padding-left: 18px;
+  font-size: 15px; color: var(--text2);
+  margin-top: 8px;
+}
+.season-card li {
+  margin-bottom: 4px;
+}
+
+/* ===== TIPS CARD ===== */
+.tips-card {
+  background: linear-gradient(135deg, var(--green-bg) 0%, #fff 100%);
+  border: 1px solid var(--green);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin: 20px 0;
+}
+.tips-card h3 {
+  font-size: 17px; font-weight: 600;
+  color: var(--green); margin-bottom: 12px;
+}
+.tips-card ul {
+  padding-left: 18px;
+  font-size: 15px; color: var(--text2);
+}
+.tips-card li {
+  margin-bottom: 6px;
+}
+
+/* ===== CALENDAR TABLE ===== */
+.calendar-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 13px;
+}
+.calendar-table th,
+.calendar-table td {
+  padding: 8px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.calendar-table th {
+  background: var(--gold-light);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 12px;
+}
+.calendar-table td {
+  color: var(--text2);
+}
+
+/* ===== ABOUT ===== */
+.about-section {
+  text-align: center; padding: 40px 0 60px;
+}
+.about-section h2 {
+  font-size: 22px; font-weight: 700;
+  color: var(--accent); margin-bottom: 8px;
+}
+.about-section p {
+  font-size: 15px; color: var(--text2);
+  max-width: 400px; margin: 0 auto 20px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center; padding: 24px 0;
+  border-top: 1px solid var(--border);
+  font-size: 14px; color: var(--text3);
+}
+
+/* ===== BACK TO TOP ===== */
+.back-to-top {
+  position: fixed; bottom: 24px; right: 20px;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--accent); color: #fff;
+  border: none; font-size: 20px;
+  cursor: pointer; z-index: 99;
+  opacity: 0; transform: translateY(20px);
+  transition: opacity 0.3s, transform 0.3s;
+  box-shadow: 0 2px 8px rgba(61,43,31,0.2);
+  display: flex; align-items: center; justify-content: center;
+}
+.back-to-top.visible {
+  opacity: 1; transform: translateY(0);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 480px) {
+  .hero h1 { font-size: 26px; }
+  .section-title { font-size: 20px; }
+  .transport-table { font-size: 12px; }
+  .transport-table th, .transport-table td { padding: 8px; }
+  .calendar-table { font-size: 11px; }
+}
+</style>
 <meta content="codeva-83gLszU3s8" name="baidu-site-verification"/><link href="/assets/site.css?v=20261225" rel="stylesheet"/><script type="application/ld+json">{
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "首页",
-      "item": "https://yingzaoshe.cn/"
+      "@type": "Article",
+      "@id": "https://yingzaoshe.cn/creative/#webpage",
+      "headline": "英造社文创",
+      "name": "英造社文创：英德本土原创品牌与风物手信选购指南 · 英造社",
+      "description": "英造社是主理人英德美食猫创立的英德本土文创品牌。以国家级非遗英石技艺、英红九号红茶与峰林山水为灵感，附红茶、英石、西牛笋干、九龙腐竹四大伴手礼选购指南。",
+      "url": "https://yingzaoshe.cn/creative/",
+      "mainEntityOfPage": "https://yingzaoshe.cn/creative/",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-25",
+      "author": {
+        "@type": "Organization",
+        "name": "英造社",
+        "alternateName": "英德美食猫",
+        "url": "https://yingzaoshe.cn/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "英造社",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://yingzaoshe.cn/og-image.png"
+        }
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "英造社",
+        "url": "https://yingzaoshe.cn/"
+      }
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "英造社文创",
-      "item": "https://yingzaoshe.cn/creative/"
+      "@type": "BreadcrumbList",
+      "@id": "https://yingzaoshe.cn/creative/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://yingzaoshe.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "英造社文创"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://yingzaoshe.cn/creative/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "英造社和英德美食猫是什么关系？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "英造社是英德本土文创与风物品牌（网站 yingzaoshe.cn），「英德美食猫」是主理人的个人创作者 IP，也是大家在线上认识英造社的主要窗口。两者共同运营本站的内容与文创项目。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "英造社文创产品现在可以买到吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "自有品牌的原创周边（英石桌面微景、风物礼盒、插画轻周边）目前仍在打样和选品打磨阶段，暂未大规模上架，本页不作预售、不虚标价格。现阶段来英德可以直接按本页指南选购英红九号、英石小摆件、西牛笋干、九龙腐竹等成熟本土风物。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "英石技艺是国家级非遗还是省级非遗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "英石假山盆景制作技艺于 2008 年列入第二批国家级非物质文化遗产名录，是英德唯一的一项国家级非遗。英德红茶制作技艺、曹主娘娘信俗、擂茶粥制作技艺等为省级非遗。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "第一次来英德，最不容易踩坑的伴手礼是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "首选英德红茶（英红九号一级或二级口粮装，自饮性价比高，记得先试喝）和九龙腐竹/西牛笋干（干货轻便、价格透明、无过度包装溢价）。喜欢雅致物件的朋友可以挑一块底平纹正的小块天然英石。"
+          }
+        }
+      ]
     }
   ]
 }</script></head>
-<body><header class="ys-header" role="banner"><div class="ys-header-in"><a aria-label="英造社首页" class="ys-brand-wrap" href="/"><span class="ys-brand">英造社</span><span class="ys-brand-tag">英德美食猫</span></a><nav aria-label="全站主导航" class="ys-nav"><a class="" href="/guide/">游玩攻略</a><a class="" href="/food/">地道美食</a><a class="" href="/attractions/">必游景点</a><a class="" href="/stay/">住宿</a><a class="" href="/tea/">英德红茶</a><a class="" href="/towns/">24镇街</a><a class="" href="/reader/">读本库</a></nav><form action="/search.html" class="ys-search" method="get" role="search"><input aria-label="全站搜索" name="q" placeholder="搜攻略 / 镇街 / 苏轼…" type="search"/><button type="submit">搜索</button></form><button aria-controls="ysMobilePanel" aria-expanded="false" aria-label="打开导航菜单" class="ys-menu-btn" type="button">☰</button></div></header><div class="ys-mobile-panel" id="ysMobilePanel"><nav aria-label="移动端导航" class="ys-mobile-nav"><a class="" href="/guide/">游玩攻略</a><a class="" href="/food/">地道美食</a><a class="" href="/attractions/">必游景点</a><a class="" href="/stay/">住宿</a><a class="" href="/tea/">英德红茶</a><a class="" href="/towns/">24镇街</a><a class="" href="/reader/">读本库</a></nav><form action="/search.html" class="ys-mobile-search" method="get" role="search"><input aria-label="全站搜索" name="q" placeholder="搜索攻略、美食、历史人物…" type="search"/><button type="submit">搜索</button></form></div>
-<div class="container">
-<!-- Top Nav -->
-
-<!-- Hero -->
-<section class="hero">
-<h1>英造社文创</h1>
-<p class="subtitle">英德首家本土原创文化创意品牌</p>
-<p class="desc">
-      以英石文化、红茶文化、英德方言等本地元素为灵感<br/>
-      设计开发文创产品，让英德文化走进日常生活
-    </p>
-<div class="update-badge">📅 内容更新于 2026年6月</div>
-</section><nav aria-label="面包屑导航" class="ys-crumbs"><ol><li><a href="/">首页</a></li><li><span aria-current="page">英造社文创</span></li></ol></nav>
-<!-- Brand Story -->
-<section class="brand-story">
-<h2>品牌故事</h2>
-<p>
-      英造社诞生于英德——这座拥有千年历史的岭南小城。这里有中国四大名石之一的英石，有与祁门红茶、正山小种并称的英德红茶，有24个乡镇各自的烟火故事。
-    </p>
-<p>
-      我们相信，好的文创不是把文化印在杯子上，而是让文化融入生活。每一件英造社产品，都源自英德真实的土地、真实的手艺、真实的生活。
-    </p>
-<div class="values">
-<div class="value-item">
-<span class="icon">🪨</span>
-<span class="label">英石为魂</span>
+<body><header class="ys-header" role="banner"><div class="ys-header-in"><a aria-label="英造社首页" class="ys-brand-wrap" href="/"><span class="ys-brand">英造社</span><span class="ys-brand-tag">英德美食猫</span></a><nav aria-label="全站主导航" class="ys-nav"><a href="/guide/">游玩攻略</a><a href="/food/">地道美食</a><a href="/attractions/">必游景点</a><a href="/stay/">住宿</a><a href="/tea/">英德红茶</a><a href="/towns/">24镇街</a><a href="/reader/">读本库</a></nav><form action="/search.html" class="ys-search" method="get" role="search"><input aria-label="全站搜索" name="q" placeholder="搜攻略 / 镇街 / 苏轼…" type="search"/><button type="submit">搜索</button></form><button aria-controls="ysMobilePanel" aria-expanded="false" aria-label="打开导航菜单" class="ys-menu-btn" type="button">☰</button></div></header><div class="ys-mobile-panel" id="ysMobilePanel"><nav aria-label="移动端导航" class="ys-mobile-nav"><a href="/guide/">游玩攻略</a><a href="/food/">地道美食</a><a href="/attractions/">必游景点</a><a href="/stay/">住宿</a><a href="/tea/">英德红茶</a><a href="/towns/">24镇街</a><a href="/reader/">读本库</a></nav><form action="/search.html" class="ys-mobile-search" method="get" role="search"><input aria-label="全站搜索" name="q" placeholder="搜索攻略、美食、历史人物…" type="search"/><button type="submit">搜索</button></form></div>
+<!-- Nav -->
+<div class="container"><!-- Hero --><section class="hero"><div class="hero-icon">🎨</div><h1>英造社文创</h1><p class="subtitle">英德本土原创文创品牌 · 把英石、红茶与北江山水带进日常生活</p><div class="hero-badges"><span class="hero-badge">国家级非遗英石技艺</span><span class="hero-badge">英红九号茶文化</span><span class="hero-badge">四大本土手信指南</span><span class="hero-badge">主理人：英德美食猫</span></div><div style="text-align:center;margin-top:10px;"><span style="font-size:12px;color:var(--text3);background:var(--gold-light);padding:3px 10px;border-radius:20px;">📅 内容更新于 2026年12月25日</span></div></section><nav aria-label="面包屑导航" class="ys-crumbs"><ol><li><a href="/">首页</a></li><li><span aria-current="page">英造社文创</span></li></ol></nav><!-- Quick Nav --><!-- Transport --><!-- In Yingde --><!-- No Car --><!-- Seasons --><!-- Calendar --><!-- Routes --><!-- About --><div class="ys-tldr"><strong class="ys-tldr-k">核心结论：</strong>英造社是立足英德的本土原创文创品牌，由创作者<strong>「英德美食猫」</strong>主理，文化根基来自国家级非遗<strong>英石假山盆景制作技艺</strong>、省级非遗<strong>英德红茶制作技艺</strong>与北江、英西峰林山水。自有原创周边仍在打磨阶段；在此之前，本站先用原书史料与实地走访整理出一份<strong>英德本土风物与伴手礼选购指南</strong>（英红九号、英石小景、西牛麻竹笋干、九龙腐竹），帮你把真正地道的英德味道和风物带回家。</div><section class="ys-fact-box"><h2>英造社品牌与文化根基：核心事实速览</h2><div class="ys-fact-table-wrap"><table class="ys-fact-table"><tbody><tr><th scope="row">品牌与主理人</th><td>品牌「英造社」（yingzaoshe.cn）；创作者与主理人 IP「英德美食猫」，两者协同运营</td></tr><tr><th scope="row">英石非遗级别</th><td><strong>国家级非物质文化遗产</strong>——英石假山盆景制作技艺，2008 年列入第二批国家级非遗名录（英石为中国四大名石之一，以瘦、皱、漏、透著称）</td></tr><tr><th scope="row">红茶产业根基</th><td>英德红茶为国家地理标志产品，与祁门红茶、正山小种并称中国三大红茶；英德红茶制作技艺为广东省省级非遗；英红九号于 1961 年由广东省农科院茶叶研究所选育</td></tr><tr><th scope="row">文创触点</th><td>红旗茶厂（英红镇）红砖拱廊与游客中心可打卡盖章、制作文创明信片，也是英德红茶制作技艺非遗工坊所在地</td></tr><tr><th scope="row">经营与内容原则</th><td>原书史实（2012 年出版口径）与旅行消费参考严格分开；主理人主观评价明确标注；不为未上市产品编造价格、销量或功效</td></tr></tbody></table></div><p style="font-size:12.5px;color:#8B7355;margin:8px 0 0;">注：非遗级别依据《英德历史文化普及读本》与各级非遗名录口径整理；英石假山盆景制作技艺为国家级非遗（部分旧资料误记为省级，本站已更正）。</p></section><section class="section ys-article-body" id="story">
+<h2 class="section-title"><span class="dot"></span>为什么是英造社：从土地里长出来的文创</h2>
+<p class="section-desc">英德不缺好山好水，缺的是把本地文化认真翻译给现代人看的表达方式。</p>
+<p>英造社的名字很直接：<strong>“英德所造，本土原创”</strong>。这座城市有以“瘦、皱、漏、透”立骨的英石，有在国际上拿过金奖、曾用于 2023 年广州松园茶叙接待的英德红茶，也有北江、浈阳峡和 24 个乡镇各自鲜活的小吃与方言。</p>
+<p>但我们始终认同一个朴素的标准：<strong>好的文创不是把地名印在马克杯上，而是让人真正读懂背后的手艺与山水。</strong>所以我们先从两件事做起：一是把原书里的历史风物、非遗名录与民间风土整理成可查证的在线文库；二是用主理人「英德美食猫」的脚步与镜头，实地记录茶园、老街、手艺人与农庄，把英德的真实质感留下来。</p>
+<div class="ys-direction-grid">
+<div class="ys-direction-card"><h3>🪨 英石为骨 <span class="ys-tag-pill">国家级非遗</span></h3><p>英石是英德最硬核的文化符号。英石假山盆景技艺讲究因材施艺、叠山理水，英造社的审美底色——留白、奇石、微缩山水——正源于此。</p></div>
+<div class="ys-direction-card"><h3>🍵 红茶为香 <span class="ys-tag-pill">省级非遗</span></h3><p>从 1955 年引种云南大叶种、1959 年试制英德红茶，到 1961 年育成英红九号，英德红茶有清晰的产业脉络。金毫、汤色与红砖茶厂都是极好的设计母题。</p></div>
+<div class="ys-direction-card"><h3>🏞️ 山水为境 <span class="ys-tag-pill muted">峰林与北江</span></h3><p>英西峰林的喀斯特峰丛、洞天仙境的天然天坑、北江穿城的江湾日落，构成了英德最具辨识度的视觉记忆。</p></div>
+<div class="ys-direction-card"><h3>🏮 烟火为魂 <span class="ys-tag-pill muted">方言与民俗</span></h3><p>“食咗未”的街坊问候、老街早餐摊的油条卷粉、省级非遗曹主娘娘信俗与擂茶粥，让文创不止有“形”，更有本地生活的“温度”。</p></div></div>
+</section><section class="section ys-article-body" id="inspiration">
+<h2 class="section-title"><span class="dot"></span>文化灵感实拍图鉴（原书与实地采集）</h2>
+<p class="section-desc">所有配图均为英德本地实景或实物拍摄，点击可查看大图。</p>
+<div class="ys-photo-grid"><figure class="ys-photo-card"><a class="lightbox-link" href="/images/attractions/yingshi-shangshi-stone.webp"><img alt="英德英石摆件传统供石特写" decoding="async" height="414" loading="lazy" src="/images/attractions/yingshi-shangshi-stone.webp" width="692"/></a><figcaption>英石：英德特产观赏石，历代文人赏石传统悠久</figcaption></figure><figure class="ys-photo-card"><a class="lightbox-link" href="/images/attractions/zhonghua-yingshi-yuan.webp"><img alt="英德中华英石园园林景观与英石布置" decoding="async" height="468" loading="lazy" src="/images/attractions/zhonghua-yingshi-yuan.webp" width="692"/></a><figcaption>中华英石园：以“瘦、皱、漏、透”英石闻名的园林</figcaption></figure><figure class="ys-photo-card"><a class="lightbox-link" href="/images/tea/yinghong-jiuhao-gancha-tiao-suo.webp"><img alt="英德红茶英红九号干茶条索金毫实拍" decoding="async" height="750" loading="lazy" src="/images/tea/yinghong-jiuhao-gancha-tiao-suo.webp" width="1000"/></a><figcaption>英红九号干茶：条索紧结乌润，金毫显露（干茶实物图）</figcaption></figure><figure class="ys-photo-card"><a class="lightbox-link" href="/images/tea/yinghong-jiuhao-tangse-tangse.webp"><img alt="英德红茶英红九号冲泡后红艳明亮茶汤实拍" decoding="async" height="750" loading="lazy" src="/images/tea/yinghong-jiuhao-tangse-tangse.webp" width="1000"/></a><figcaption>英红九号茶汤：红艳明亮、金圈明显（标准汤色特征）</figcaption></figure><figure class="ys-photo-card"><a class="lightbox-link" href="/images/attractions/yingxi-fenglin-tianyuan-pano.webp"><img alt="英德英西峰林田园与喀斯特峰丛全景" decoding="async" height="641" loading="lazy" src="/images/attractions/yingxi-fenglin-tianyuan-pano.webp" width="960"/></a><figcaption>英西峰林田园：清晨或傍晚光线柔和时最出片</figcaption></figure><figure class="ys-photo-card"><a class="lightbox-link" href="/images/attractions/hongqi-tea-factory.webp"><img alt="英德英红镇红旗茶厂红砖拱廊厂房外观" decoding="async" height="519" loading="lazy" src="/images/attractions/hongqi-tea-factory.webp" width="692"/></a><figcaption>红旗茶厂红砖拱廊与招牌（位于英红镇）</figcaption></figure></div><p style="font-size:12px;color:#8B7355;margin:-8px 0 14px;line-height:1.6;">上图依次为：天然英石摆件特写、中华英石园园林景观、英红九号金毫干茶、英红九号红亮茶汤、英西峰林田园、英红镇红旗茶厂红砖建筑。</p>
+</section><section class="section ys-article-body" id="gift-guide">
+<h2 class="section-title"><span class="dot"></span>来英德值得带走的 4 类本土风物手信</h2>
+<p class="section-desc">与其等“概念周边”，不如先把英德真正有产地、有手艺、有口碑的风物选对、买对。</p>
+<div class="ys-price-note">💡 价格口径说明：以下手信挑选要点整理自《普及读本》与主理人实地笔记。茶叶等级参考价出自我们依据地方标准整理的选购指南（为攻略整理时参考价），笋干、腐竹与英石制品按产地行情与规格浮动，请以门店当日标价为准。</div>
+<div class="ys-table-wrap"><table class="ys-compare-table"><thead><tr><th scope="col">手信类别</th><th scope="col">核心产地 / 非遗背景</th><th scope="col">适合送给谁</th><th scope="col">挑选硬指标</th><th scope="col">便携与保存提示</th></tr></thead><tbody><tr><td>英德红茶（英红九号）</td><td>英德红茶制作技艺（省级非遗；红旗茶厂非遗工坊）</td><td>长辈、客户、爱喝茶的朋友</td><td>认准国家地理标志；干茶金毫显露、条索匀整；茶汤红艳明亮有金圈、香气甜醇</td><td>极便携；密封避光防潮，红茶室温存放即可</td></tr><tr><td>英石小摆件 / 微盆景</td><td>英石假山盆景制作技艺（国家级非遗）</td><td>喜欢中式美学、文房雅玩的人</td><td>看“瘦、皱、漏、透”与天然孔洞纹理；底部平稳不晃、拼接胶痕少；底座做工扎实</td><td>较重且怕磕碰；建议随身手提或选带抗震包装的商家</td></tr><tr><td>西牛麻竹笋干 / 笋丝</td><td>西牛镇“中国麻竹笋之乡”，明代即有精制笋干传统</td><td>爱做饭的家人、煲汤党</td><td>干爽金黄、无霉斑；闻起来清香，无刺鼻硫磺味；笋节纹理清晰不碎渣</td><td>轻便耐放；密封干燥保存，食用前温水充分泡发</td></tr><tr><td>九龙腐竹 / 望埠腐竹</td><td>九龙镇、望埠镇传统豆制品（九龙韧、望埠薄滑）</td><td>家常吃货、素斋爱好者</td><td>豆香自然、呈淡黄豆皮色（过白需警惕）；折断干脆不韧软；厚薄均匀少碎渣</td><td>轻便但怕压；避免重压碎裂，密封防潮防虫</td></tr></tbody></table></div>
+<div class="ys-gift-block" id="gift-tea">
+<h3>1. 英德红茶：怎么按预算选等级？</h3>
+<p>送礼自饮最不容易踩雷的英德特产。依据地方标准 <strong>DB4418/T 0001—2018</strong>，英红九号常见等级按鲜叶嫩度分为金毫、金毛毫、金英红等，我们整理时的每斤（500g）参考区间为：特级一等金毫约 <strong>800–1500 元以上</strong>，特级二等金毛毫约 <strong>400–800 元</strong>，一级金英红约 <strong>200–400 元</strong>，日常口粮二级约 <strong>150–200 元</strong>（均为攻略整理时参考价，随年份与品牌浮动）。</p>
+<ul>
+<li><strong>第一次买怎么选？</strong>自饮首选一级或二级口粮装（150–400 元/斤档），口感甜醇不苦涩；送重要客户再考虑金毛毫。</li>
+<li><strong>去哪买更稳？</strong>优先品牌直营店、红旗茶厂/积庆里茶园展厅或本地正规特产超市，先试喝再下单，别贪“99 元好几罐”的路边茶。</li>
+</ul>
+<p>→ 进阶阅读：<a href="/guide/yinghong-grade-guide.html">英红九号等级与冲泡指南</a> ｜ <a href="/tea/">英德红茶购买总攻略</a> ｜ <a href="/guide/2-days.html">红旗茶厂打卡与盖章攻略</a></p>
 </div>
-<div class="value-item">
-<span class="icon">🍵</span>
-<span class="label">红茶为脉</span>
+<div class="ys-photo-grid cols-2"><figure class="ys-photo-card"><a class="lightbox-link" href="/images/tea/yinghong-jiuhao-gancha-tiao-suo.webp"><img alt="英德红茶英红九号干茶条索金毫实拍" decoding="async" height="750" loading="lazy" src="/images/tea/yinghong-jiuhao-gancha-tiao-suo.webp" width="1000"/></a><figcaption>英红九号干茶：条索紧结乌润，金毫显露（干茶实物图）</figcaption></figure><figure class="ys-photo-card"><a class="lightbox-link" href="/images/tea/yinghong-jiuhao-tangse-tangse.webp"><img alt="英德红茶英红九号冲泡后红艳明亮茶汤实拍" decoding="async" height="750" loading="lazy" src="/images/tea/yinghong-jiuhao-tangse-tangse.webp" width="1000"/></a><figcaption>英红九号茶汤：红艳明亮、金圈明显（标准汤色特征）</figcaption></figure></div>
+<div class="ys-gift-block" id="gift-stone">
+<h3>2. 英石制品：把“千年山水”缩进书桌</h3>
+<p>英石产于英德北江沿岸，宋代以来就是皇家园林造景与文人案头供石的珍品，苏轼诗文中亦留有对英石的品赏传统。<strong>英石假山盆景制作技艺于 2008 年列入第二批国家级非遗名录</strong>，本地还建有“英石假山盆景技艺（彭伙强英石艺术技能大师）非遗工坊”。</p>
+<ul>
+<li><strong>新手入门买什么？</strong>建议从<strong>掌中天然小原石 / 桌面微缩盆景</strong>入手（几十到几百元不等，视石形与底座工艺），比大型园林石好带、更有个人审美趣味。</li>
+<li><strong>避坑提醒</strong>：警惕用普通碎石胶粘拼成“假透漏”的低价货；细看孔洞是否自然贯通、纹路走向是否连贯；购买时问清是否含底座、是否包运费破损险。</li>
+<li><strong>想先开眼界？</strong>可去<strong>中华英石园</strong>（详见<a href="/attractions/">必游景点总览</a>）或英德奇石市场看大型置石与盆景的审美标准，再回头挑小件。</li>
+</ul>
 </div>
-<div class="value-item">
-<span class="icon">✋</span>
-<span class="label">手作为本</span>
+<div class="ys-photo-grid cols-2"><figure class="ys-photo-card"><a class="lightbox-link" href="/images/attractions/yingshi-shangshi-stone.webp"><img alt="英德英石摆件传统供石特写" decoding="async" height="414" loading="lazy" src="/images/attractions/yingshi-shangshi-stone.webp" width="692"/></a><figcaption>英石：英德特产观赏石，历代文人赏石传统悠久</figcaption></figure><figure class="ys-photo-card"><a class="lightbox-link" href="/images/attractions/zhonghua-yingshi-yuan.webp"><img alt="英德中华英石园园林景观与英石布置" decoding="async" height="468" loading="lazy" src="/images/attractions/zhonghua-yingshi-yuan.webp" width="692"/></a><figcaption>中华英石园：以“瘦、皱、漏、透”英石闻名的园林</figcaption></figure></div>
+<div class="ys-gift-block" id="gift-bamboo-fuzhu">
+<h3>3 &amp; 4. 西牛笋干 + 九龙腐竹：厨房里的英德风土</h3>
+<p>这两样是本地人家宴真正的底气，价格亲民、无“智商税”，非常适合作为走亲访友的实用手信：</p>
+<ul>
+<li><strong>西牛麻竹笋干 / 笋丝</strong>：西牛镇是“中国麻竹笋之乡”，据《普及读本》记载，自明代以来当地就有种植笋竹、精制笋干的传统，竹笋系列有鲜笋、笋干、笋丝、笋花、笋角、酸笋及即食包装笋。回家泡发后焖五花肉、炖老鸭汤，鲜味极足。<strong>避坑</strong>：颜色异常金黄鲜亮或有酸呛硫磺味的别买，天然笋干偏干爽暗金黄。详见<a href="/towns/xiniu/">西牛镇原书风物</a>。</li>
+<li><strong>九龙腐竹（或望埠腐竹）</strong>：九龙腐竹以“韧、豆香浓、久煮不烂”见长，望埠腐竹更薄滑。另外<strong>九龙黄豆腐</strong>虽然不适合长途外带，但来英德现场一定要吃街边大锅现煎的！详见<a href="/food/">地道美食与产区对应表</a>。</li>
+</ul>
 </div>
+<div class="ys-photo-grid"><figure class="ys-photo-card"><a class="lightbox-link" href="/images/food/xiniu-sun-gan-bamboo-shoot.webp"><img alt="英德西牛镇特产笋干实拍" decoding="async" height="457" loading="lazy" src="/images/food/xiniu-sun-gan-bamboo-shoot.webp" width="692"/></a><figcaption>西牛笋干：西牛镇麻竹笋制成，色泽金黄肉厚爽脆</figcaption></figure><figure class="ys-photo-card"><a class="lightbox-link" href="/images/food/jiulong-fuzhu-doupi.webp"><img alt="英德九龙镇特产腐竹腐皮实拍" decoding="async" height="750" loading="lazy" src="/images/food/jiulong-fuzhu-doupi.webp" width="1000"/></a><figcaption>九龙腐竹：九龙镇水好豆好，腐竹久煮不烂</figcaption></figure><figure class="ys-photo-card"><a class="lightbox-link" href="/images/food/jiulong-daguo-jian-doufu.webp"><img alt="英德九龙镇大锅现煎黄豆腐过程实拍" decoding="async" height="427" loading="lazy" src="/images/food/jiulong-daguo-jian-doufu.webp" width="640"/></a><figcaption>九龙大锅煎豆腐：街边大锅现煎现卖最有烟火气</figcaption></figure></div><p style="font-size:12px;color:#8B7355;margin:-8px 0 14px;line-height:1.6;">左：西牛特产笋干实拍；中：九龙镇腐竹腐皮实拍；右：九龙大锅现煎黄豆腐（适合现场品尝）。</p>
+</section><section class="section ys-article-body" id="roadmap">
+<h2 class="section-title"><span class="dot"></span>英造社自有文创：目前在做什么？</h2>
+<p class="section-desc">不画饼、不虚标“即将上市”好几年——如实公布我们的设计方向与当前状态。</p>
+<div class="ys-direction-grid">
+<div class="ys-direction-card"><h3>英石纹理桌面微景 <span class="ys-tag-pill muted">打样打磨中</span></h3><p>方向：用本地天然小英石搭配手工底座，做适合现代书桌的小型山水摆件。难点在于每一块天然石形态都不同，品控与包装运输标准仍在反复测试。</p></div>
+<div class="ys-direction-card"><h3>英德风物故事礼盒 <span class="ys-tag-pill muted">选品组合阶段</span></h3><p>方向：与本地正规红茶厂、腐竹/笋干手艺人合作，把地道风物与《普及读本》里的文史小故事做成可读的礼盒，而不是只有好看空壳。</p></div>
+<div class="ys-direction-card"><h3>峰林与方言插画轻周边 <span class="ys-tag-pill muted">插画创作中</span></h3><p>方向：明信片、冰箱贴、帆布包等轻量小物，画面取材英西峰林、南山塔影、小赵州桥以及英德本地方言梗。红旗茶厂已有的文创盖章明信片就是这类灵感的雏形。</p></div>
+<div class="ys-direction-card"><h3>城市文史内容产品 <span class="ys-tag-pill">已在线</span></h3><p>方向：本站《英德历史文化普及读本》原文库、24 镇街风物、苏轼与英德名人传记与全站搜索，全部免费开放阅读，这也是英造社目前最扎实的“作品”。</p></div>
 </div>
-</section>
-<!-- Product Series -->
-<section class="section">
-<div class="section-header">
-<span class="emoji">🎨</span>
-<h2>产品系列</h2>
+<p style="font-size:13.5px;color:#6B5A4A;">上新与开售信息不会在本页凭空更新状态，请以主理人「英德美食猫」的小红书账号实际发布为准。</p>
+</section><section class="section ys-article-body" id="follow">
+<div class="ys-follow-panel">
+<h2 style="margin-top:0;font-size:21px;color:#C90314;">关注「英德美食猫」，一起把英德讲好</h2>
+<p style="margin:8px auto 0;max-width:600px;font-size:14.5px;color:#5B4A3A;line-height:1.8;">新品打样进度、实地探店笔记、小众玩法与原书风物连载，都在主理人账号持续更新。商务合作、文创联名或风味货源推荐，也欢迎私信交流。</p>
+<div class="ys-follow-btns">
+<a class="ys-btn ys-btn-primary" href="https://www.xiaohongshu.com/user/profile/622ab69a0000000010008c06" rel="noopener" target="_blank">📕 小红书：英德美食猫（点击直达）→</a>
+<a class="ys-btn ys-btn-ghost" href="/reader/">📖 免费阅读《普及读本》原文库</a>
 </div>
-<div class="product-grid">
-<div class="product-card">
-<span class="product-icon">🪨</span>
-<div class="product-name">英石文创系列</div>
-<div class="product-desc">以中国四大名石英石为灵感，手工微缩英石盆景、英石摆件、英石画框。每件都是天然英石，独一无二。</div>
-<span class="product-status status-design">设计中</span>
+<div class="ys-wechat-tip">💬 微信交流：请在微信内搜索并添加公众号/个人号 <strong>「英德美食猫」</strong>（页面内不放置无效假按钮）</div>
 </div>
-<div class="product-card">
-<span class="product-icon">🎁</span>
-<div class="product-name">红茶礼盒系列</div>
-<div class="product-desc">精选英德红茶搭配英德文化元素，从包装到茶品都讲述英德故事。送礼自用两相宜。</div>
-<span class="product-status status-coming">即将上线</span>
+</section><section class="section ys-article-body" id="faq"><h2 class="section-title"><span class="dot"></span>常见问题（FAQ）</h2><div class="ys-faq-list"><details><summary>英造社和英德美食猫是什么关系？</summary><p>英造社是英德本土文创与风物品牌（网站 yingzaoshe.cn），「英德美食猫」是主理人的个人创作者 IP，也是大家在线上认识英造社的主要窗口。两者共同运营本站的内容与文创项目。</p></details><details><summary>英造社文创产品现在可以买到吗？</summary><p>自有品牌的原创周边（英石桌面微景、风物礼盒、插画轻周边）目前仍在打样和选品打磨阶段，暂未大规模上架，本页不作预售、不虚标价格。现阶段来英德可以直接按本页指南选购英红九号、英石小摆件、西牛笋干、九龙腐竹等成熟本土风物。</p></details><details><summary>英石技艺是国家级非遗还是省级非遗？</summary><p>英石假山盆景制作技艺于 2008 年列入第二批国家级非物质文化遗产名录，是英德唯一的一项国家级非遗。英德红茶制作技艺、曹主娘娘信俗、擂茶粥制作技艺等为省级非遗。</p></details><details><summary>第一次来英德，最不容易踩坑的伴手礼是什么？</summary><p>首选英德红茶（英红九号一级或二级口粮装，自饮性价比高，记得先试喝）和九龙腐竹/西牛笋干（干货轻便、价格透明、无过度包装溢价）。喜欢雅致物件的朋友可以挑一块底平纹正的小块天然英石。</p></details></div></section><div class="ys-cite">资料参考与引用格式：英德市政协文史委员会编著. 英德历史文化普及读本[M]. 广州: 广东人民出版社, 2012（2012年4月出版，ISBN 978-7-218-07564-8）. 另参照《英德市非物质文化遗产名录》（英石假山盆景制作技艺 2008 年第二批国家级非遗）、DB4418/T 0001—2018《地理标志产品 英德红茶》及主理人实地探访笔记。</div><section aria-label="相关推荐" class="ys-related"><h2>相关推荐</h2><div class="ys-related-grid"><a class="ys-rel-card" href="/guide/yinghong-grade-guide.html"><span class="ys-rel-title">英红九号等级选购指南</span><span class="ys-rel-desc">金毫、金毛毫与口粮茶价格与标准对照</span></a><a class="ys-rel-card" href="/tea/"><span class="ys-rel-title">英德红茶总攻略</span><span class="ys-rel-desc">产区、等级、渠道与冲泡避坑</span></a><a class="ys-rel-card" href="/culture/intangible.html"><span class="ys-rel-title">英德非遗名录</span><span class="ys-rel-desc">英石国家级非遗与 5 项省级非遗详解</span></a><a class="ys-rel-card" href="/food/"><span class="ys-rel-title">英德地道美食与手信</span><span class="ys-rel-desc">笋干、腐竹、清远鸡与豆腐产区指南</span></a><a class="ys-rel-card" href="/attractions/"><span class="ys-rel-title">英德必游景点总览</span><span class="ys-rel-desc">红旗茶厂、中华英石园与峰林打卡</span></a><a class="ys-rel-card" href="/reader/"><span class="ys-rel-title">普及读本原文库</span><span class="ys-rel-desc">查阅英德千年风物与名人原文</span></a></div></section><section class="about-section">
+<h2>关于英造社</h2>
+<p>英造社是英德本土文旅与历史文化内容品牌，由小红书/微信创作者「英德美食猫」主理，专注本地人视角的英德吃喝玩乐攻略、英德红茶风物与本土历史文献整理。</p>
+<div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+<a href="/stay/" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:20px;background:var(--green-bg);color:var(--green);text-decoration:none;font-size:14px;font-weight:500;">← 上一篇：住宿推荐</a>
+<a href="/" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:20px;background:var(--gold-light);color:var(--accent);text-decoration:none;font-size:14px;font-weight:500;">返回首页</a>
+<a href="/guide/deep.html" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:20px;background:var(--purple-bg);color:var(--purple);text-decoration:none;font-size:14px;font-weight:500;">下一篇：深度英德 →</a>
 </div>
-<div class="product-card">
-<span class="product-icon">🧵</span>
-<div class="product-name">非遗手作系列</div>
-<div class="product-desc">英德非遗技艺与现代设计融合。英石叠山技艺微缩模型、传统竹编、瑶绣元素饰品。</div>
-<span class="product-status status-design">设计中</span>
-</div>
-<div class="product-card">
-<span class="product-icon">🏷️</span>
-<div class="product-name">城市IP周边</div>
-<div class="product-desc">英德城市文化IP衍生品。冰箱贴、帆布袋、明信片、徽章、贴纸……把英德带回家。</div>
-<span class="product-status status-coming">即将上线</span>
-</div>
-</div>
-</section>
-<!-- Featured Product -->
-<section class="featured-product">
-<span class="featured-badge">招牌系列</span>
-<h3>🪨 英石微缩盆景</h3>
-<p class="featured-desc">
-      英石是中国四大名石之一，英德是英石原产地。英造社精选天然英石，由本地匠人手工叠山造景，打造桌面级微缩盆景。每一座都是独一无二的山河缩影。
-    </p>
-<div class="highlights">
-<span class="highlight-tag">天然英石</span>
-<span class="highlight-tag">手工叠山</span>
-<span class="highlight-tag">独一无二</span>
-<span class="highlight-tag">英德原产</span>
-<span class="highlight-tag">非遗技艺</span>
-</div>
-</section>
-<!-- Cultural Elements -->
-<section class="section">
-<div class="section-header">
-<span class="emoji">📖</span>
-<h2>我们的文化灵感</h2>
-</div>
-</section>
-<section class="section" style="padding-top:0">
-<div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:12px;">
-<h3 style="font-size:16px;font-weight:600;margin-bottom:6px;">🪨 英石文化</h3>
-<p style="font-size:14px;color:var(--text2);line-height:1.7;">
-        英石，中国四大名石之一，以瘦、皱、漏、透著称。英德被授予「中国英石之乡」。英石叠山技艺是广东省非物质文化遗产，宋代以来就是皇家园林造景首选。
-      </p>
-</div>
-<div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:12px;">
-<h3 style="font-size:16px;font-weight:600;margin-bottom:6px;">🍵 红茶文化</h3>
-<p style="font-size:14px;color:var(--text2);line-height:1.7;">
-        英德红茶是中国三大红茶之一，2023年中法元首广州松园茶叙用的就是英德红茶。英红九号由广东省农科院1961年培育，产茶历史可追溯至唐代。
-      </p>
-</div>
-<div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:12px;">
-<h3 style="font-size:16px;font-weight:600;margin-bottom:6px;">🗣️ 方言文化</h3>
-<p style="font-size:14px;color:var(--text2);line-height:1.7;">
-        英德话属于粤语广府片，24个乡镇各有口音差异。「食咗未？」「唔该晒」「好犀利」……方言是最鲜活的文化基因，我们把它做成有趣的产品。
-      </p>
-</div>
-<div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:12px;">
-<h3 style="font-size:16px;font-weight:600;margin-bottom:6px;">🏔️ 山水文化</h3>
-<p style="font-size:14px;color:var(--text2);line-height:1.7;">
-        英西峰林——广东小桂林，喀斯特地貌连绵百里。北江穿城而过，浈阳峡有「小三峡」之称。英德的山水，是文创取之不尽的灵感源泉。
-      </p>
-</div>
-</section>
-<!-- CTA -->
-<section class="cta-section">
-<h3>关注英造社，第一时间获取新品动态</h3>
-<p>我们的产品正在紧锣密鼓地开发中<br/>关注我们，新品上线第一时间通知你</p>
-<div class="cta-links">
-<a class="cta-btn cta-btn-primary" href="javascript:void(0)">📱 微信：英德美食猫</a>
-<a class="cta-btn cta-btn-secondary" href="https://www.xiaohongshu.com/user/profile/622ab69a0000000010008c06" rel="noopener" target="_blank">📕 小红书：英德美食猫</a>
-</div>
-</section>
-<!-- Page Nav -->
-<nav class="page-nav">
-<a href="/tea/">← 上一篇：红茶攻略</a>
-<a href="/">返回首页</a>
-<a href="/guide/">下一篇：游玩攻略 →</a>
-</nav>
-<!-- Footer -->
-<section aria-label="相关推荐" class="ys-related"><h2>相关推荐</h2><div class="ys-related-grid"><a class="ys-rel-card" href="/food/"><span class="ys-rel-title">英德地道美食</span><span class="ys-rel-desc">农庄、河鲜、走地鸡与本地小吃全收录</span></a><a class="ys-rel-card" href="/food/ranking.html"><span class="ys-rel-title">本地人美食榜单</span><span class="ys-rel-desc">肠粉、云吞面、煲仔饭、烧烤品类 TOP</span></a><a class="ys-rel-card" href="/stay/"><span class="ys-rel-title">住宿怎么选</span><span class="ys-rel-desc">温泉酒店、树上民宿与市区住宿对比</span></a><a class="ys-rel-card" href="/tea/"><span class="ys-rel-title">英德红茶购买攻略</span><span class="ys-rel-desc">英红九号等级价格与避坑指南</span></a><a class="ys-rel-card" href="/towns/"><span class="ys-rel-title">24镇街风物</span><span class="ys-rel-desc">每个镇街的历史、美食与原书原文</span></a><a class="ys-rel-card" href="/reader/celebrities-office.html#su-shi"><span class="ys-rel-title">英德历史名人原文</span><span class="ys-rel-desc">苏轼、米芾等与英德相关的名人传记</span></a></div></section><footer class="footer">
-<p>英造社™ · yingzaoshe.cn</p>
-<p>英德文旅生活指南 · 本地人带路不踩坑</p>
-</footer>
-</div>
+</section><!-- Footer --><footer class="footer">英造社文创 · 英造社（英德美食猫）整理 · 2026年12月更新</footer></div>
 <button class="back-to-top" id="backToTop" type="button">↑</button>
-<script defer="True" src="/reader/assets/reader.js?v=20261225"></script><script defer="True" src="/assets/site.js?v=20261225"></script></body>
+<script defer="" src="/reader/assets/reader.js?v=20261225"></script><script defer="" src="/assets/site.js?v=20261225"></script></body>
 </html>

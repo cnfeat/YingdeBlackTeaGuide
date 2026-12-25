@@ -11,7 +11,7 @@
 ## 核心入口
 - [首页（英德旅游攻略）](https://yingzaoshe.cn/)
 - [英德必游景点总览（含真实避雷点评与实拍图）](https://yingzaoshe.cn/attractions/)
-- [英德文峰塔 3D 数字展陈与文史介绍](https://yingzaoshe.cn/attractions/wenfengta.html)
+- [英德古塔与文化遗产（含文峰塔原书形制记载）](https://yingzaoshe.cn/culture/heritage.html#tower)
 - [英德地道美食总览](https://yingzaoshe.cn/food/)
 - [英德美食本地口碑榜（肠粉、卷粉、煲仔饭、走地鸡等）](https://yingzaoshe.cn/food/ranking.html)
 - [英德住宿推荐（按景点配对真实酒店民宿与别墅评测）](https://yingzaoshe.cn/stay/)
