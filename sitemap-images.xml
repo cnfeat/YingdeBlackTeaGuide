@@ -738,6 +738,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://yingzaoshe.cn/culture/caozhu.html</loc>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/culture/caozhu-wenchuang.webp</image:loc>
+      <image:title>英造社 × 曹主娘娘 万事顺遂祈福系列文创设计</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://yingzaoshe.cn/culture/heritage.html</loc>
     <image:image>
       <image:loc>https://yingzaoshe.cn/images/attractions/hanguang-penglisi-pagoda.webp</image:loc>
@@ -1355,6 +1362,65 @@
     <image:image>
       <image:loc>https://yingzaoshe.cn/images/attractions/tianmengou-jiuzhou-treehouse.webp</image:loc>
       <image:title>英德九州驿站天门沟树上木屋民宿实拍</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yingzaoshe.cn/tea/</loc>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-categories.webp</image:loc>
+      <image:title>英德红茶品类</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-elizabeth.webp</image:loc>
+      <image:title>伊丽莎白女王与英德红茶</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-sensory.webp</image:loc>
+      <image:title>英德红茶感官特征</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-garden.webp</image:loc>
+      <image:title>英德茶园</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-yiya-liangye.webp</image:loc>
+      <image:title>一芽两叶采摘标准</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-buds.webp</image:loc>
+      <image:title>英德茶芽</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-factory.webp</image:loc>
+      <image:title>英德红茶厂家品牌</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-liquor.webp</image:loc>
+      <image:title>红茶茶汤金圈</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-brewing.webp</image:loc>
+      <image:title>冲泡方法</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-leaves.webp</image:loc>
+      <image:title>红茶茶渣</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-fresh-leaves.webp</image:loc>
+      <image:title>鲜茶叶</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/tea-yinghong9-pack.webp</image:loc>
+      <image:title>英红九号包装</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/wechat-qr.webp</image:loc>
+      <image:title>英德美食猫微信二维码</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yingzaoshe.cn/images/tea/xhs-profile.webp</image:loc>
+      <image:title>英德美食猫小红书主页</image:title>
     </image:image>
   </url>
   <url>
