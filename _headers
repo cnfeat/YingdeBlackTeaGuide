@@ -1,40 +1,40 @@
-# ===== Cache Strategy =====
+# Cloudflare Pages headers（GitHub Pages 不读取本文件；站点已通过 meta CSP 提供脚本限制）
+# 注意：若未来迁移 Cloudflare Pages，修改 CSS/JS 时请同步升级 HTML 中引用的 ?v= 版本号
+
+# ===== Default Cache Strategy =====
 /*
-Cache-Control: public, max-age=0, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
-# Static assets — cache for 1 year
-/*.{png,jpg,jpeg,gif,svg,webp,ico}
-Cache-Control: public, max-age=31536000, immutable
-
-/*.{css,js}
-Cache-Control: public, max-age=31536000, immutable
-
-# HTML pages — no cache (revalidate on every request)
+# HTML pages — no cache
 /*.html
-Cache-Control: public, max-age=0, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
-# Sitemap & robots — short cache
+# CSS & JS — cache 7 days (支持 ?v= 版本号刷新)
+/*.css
+  Cache-Control: public, max-age=604800, must-revalidate
+/*.js
+  Cache-Control: public, max-age=604800, must-revalidate
+
+# Images — cache 1 year (文件名语义固定，更新时更换文件名)
+/images/*
+  Cache-Control: public, max-age=31536000, immutable
+/reader/images/*
+  Cache-Control: public, max-age=31536000, immutable
+/*.{png,jpg,jpeg,gif,svg,webp,ico}
+  Cache-Control: public, max-age=2592000
+
+# Sitemap / robots / llms.txt
 /sitemap.xml
-Cache-Control: public, max-age=3600, must-revalidate
-
+  Cache-Control: public, max-age=3600, must-revalidate
 /robots.txt
-Cache-Control: public, max-age=3600, must-revalidate
+  Cache-Control: public, max-age=3600, must-revalidate
+/llms.txt
+  Cache-Control: public, max-age=3600, must-revalidate
 
-# Manifest — long cache
-/manifest.json
-Cache-Control: public, max-age=86400, immutable
-
-# ===== Security Headers =====
+# ===== Security Headers（与页面内 meta CSP 保持一致，避免双重策略冲突） =====
 /*
-X-Content-Type-Options: nosniff
-X-Frame-Options: DENY
-X-XSS-Protection: 1; mode=block
-Referrer-Policy: strict-origin-when-cross-origin
-Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:;
-
-# ===== Performance =====
-/*
-Access-Control-Allow-Origin: *
-
-# ===== Compression =====
-/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html class="ys-hdr ys-tight-hero" lang="zh-CN">
+<head><meta content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'" http-equiv="Content-Security-Policy"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="英德文峰塔位于大站镇江南村北江东岸台地，明代天启年间募建，八角九级高约48.5米，与南山鸣弦峰隔江构成“塔影南山”景观。含文史详解、原书第九章建筑数据与交互3D拆解模型。" name="description"/>
+<title>英德文峰塔：明代古塔历史、建筑结构与3D数字展陈 · 英造社</title>
+<style>
+  :root{
+    --paper:#eee8dc; --paper-light:#f8f4ea;
+    --ink:#252721; --muted:#727268;
+    --line:rgba(50,53,45,.17); --line-strong:rgba(50,53,45,.32);
+    --cinnabar:#9f4436; --jade:#3f554b; --gold:#a28659;
+    --tea:#3C9D4E;            /* 英德美食猫 品牌茶绿 */
+    --tea-dark:#2f7d3c;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;height:100%;}
+  body{
+    color:var(--ink);
+    background:
+      radial-gradient(circle at 72% 11%, rgba(159,68,54,.09), transparent 27rem),
+      radial-gradient(circle at 16% 66%, rgba(63,85,75,.08), transparent 31rem),
+      var(--paper);
+    font-family:"Songti SC","STSong","SimSun",serif;
+    overflow:hidden;
+  }
+  #app{position:fixed;inset:0;}
+  canvas{display:block;}
+
+  /* 顶部品牌 */
+  .site-header{
+    position:fixed;top:0;left:0;right:0;z-index:5;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:18px 26px;border-bottom:1px solid var(--line);
+    pointer-events:none;
+  }
+  .brand{display:inline-flex;align-items:center;gap:13px;text-decoration:none;color:inherit;pointer-events:auto;}
+  .brand-seal{
+    width:46px;height:46px;display:grid;place-items:center;
+    color:var(--paper-light);border:1px solid rgba(255,255,255,.38);
+    outline:1px solid var(--cinnabar);outline-offset:2px;background:var(--cinnabar);
+    font-family:"STXingkai","HanziPen SC","KaiTi",serif;font-size:34px;line-height:1;
+  }
+  .brand-copy strong{display:block;font-size:18px;font-weight:400;letter-spacing:.22em;}
+  .brand-copy small{display:block;margin-top:4px;color:var(--muted);font:8px/1.2 Georgia,serif;letter-spacing:.18em;}
+
+  /* 底部文史卡 */
+  .info-card{
+    position:fixed;left:26px;bottom:26px;z-index:5;width:min(380px,calc(100% - 52px));
+    background:rgba(248,244,234,.86);backdrop-filter:blur(14px);
+    border:1px solid var(--line-strong);border-radius:16px;
+    padding:18px 20px;box-shadow:0 18px 50px rgba(40,40,30,.16);
+  }
+  .info-card h1{margin:0 0 2px;font-size:22px;font-weight:400;letter-spacing:.16em;}
+  .info-card .sub{margin:0 0 12px;color:var(--cinnabar);font-size:12px;letter-spacing:.1em;}
+  .info-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:13px;line-height:1.55;}
+  .info-card dt{color:var(--muted);white-space:nowrap;}
+  .info-card dd{margin:0;}
+  .info-card .note{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.6;}
+
+  /* 控制条 */
+  .controls{
+    position:fixed;right:26px;bottom:26px;z-index:5;display:flex;flex-direction:column;gap:10px;align-items:flex-end;
+  }
+  .btn{
+    appearance:none;border:1px solid var(--line-strong);background:rgba(248,244,234,.9);
+    color:var(--ink);font-family:inherit;font-size:13px;letter-spacing:.08em;
+    padding:10px 16px;border-radius:999px;cursor:pointer;transition:.2s;min-width:104px;text-align:center;
+  }
+  .btn:hover{border-color:var(--tea);color:var(--tea-dark);}
+  .btn.on{background:var(--tea);border-color:var(--tea);color:#fff;}
+
+  .hint{
+    position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:4;
+    color:var(--muted);font-size:11px;letter-spacing:.14em;pointer-events:none;
+  }
+
+  #loader{
+    position:fixed;inset:0;z-index:9;display:grid;place-items:center;
+    background:var(--paper);color:var(--muted);letter-spacing:.2em;font-size:13px;transition:opacity .5s;
+  }
+  #loader.hide{opacity:0;pointer-events:none;}
+
+  @media (max-width:640px){
+    .site-header{padding:14px 16px;}
+    .info-card{left:12px;right:12px;bottom:12px;width:auto;}
+    .controls{right:12px;bottom:auto;top:74px;flex-direction:row;flex-wrap:wrap;justify-content:flex-end;max-width:60%;}
+    .btn{min-width:0;padding:8px 12px;font-size:12px;}
+    .hint{display:none;}
+  }
+</style>
+<link href="https://yingzaoshe.cn/attractions/wenfengta.html" rel="canonical"/><meta content="article" property="og:type"/><meta content="英德文峰塔数字展陈｜明代古塔3D结构与文史记载" property="og:title"/><meta content="可旋转、拆解文峰塔3D结构，并查阅《英德历史文化普及读本》所载文峰塔历史与邓允燧建塔记载。" property="og:description"/><meta content="https://yingzaoshe.cn/attractions/wenfengta.html" property="og:url"/><meta content="https://yingzaoshe.cn/og-image.png" property="og:image"/><style>#app{height:78vh;min-height:460px;position:relative;}body{overflow:auto !important;}.wft-article{max-width:760px;margin:0 auto;padding:28px 18px 60px;background:#FFFAFA;color:#3D2B1F;line-height:1.85;font-size:15.5px;position:relative;z-index:5;}.wft-article h2{color:#C90314;font-size:21px;margin:26px 0 10px;}.wft-card{background:#fff;border:1px solid #E8D5D5;border-radius:12px;padding:18px 20px;margin:14px 0;}.wft-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;}.wft-links a{display:inline-block;background:#C90314;color:#fff;padding:8px 15px;border-radius:20px;text-decoration:none;font-size:13.5px;}.wft-links a.ghost{background:#fff;color:#C90314;border:1px solid #C90314;}</style><style>#app{height:78vh;min-height:460px;position:relative;}body{overflow:auto !important;}.wft-article{max-width:760px;margin:0 auto;padding:28px 18px 60px;background:#FFFAFA;color:#3D2B1F;line-height:1.85;font-size:15.5px;position:relative;z-index:5;}.wft-article h2{color:#C90314;font-size:21px;margin:26px 0 10px;}.wft-card{background:#fff;border:1px solid #E8D5D5;border-radius:12px;padding:18px 20px;margin:14px 0;}.wft-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;}.wft-links a{display:inline-block;background:#C90314;color:#fff;padding:8px 15px;border-radius:20px;text-decoration:none;font-size:13.5px;}.wft-links a.ghost{background:#fff;color:#C90314;border:1px solid #C90314;}</style><meta content="codeva-83gLszU3s8" name="baidu-site-verification"/><link href="/assets/site.css?v=20261225" rel="stylesheet"/><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "英德文峰塔数字展陈与文史介绍",
+      "description": "英德文峰塔位于大站镇江南村委北江东岸台地，明代天启年间募建，八角九层空心砖塔高约48.5米，广东省文物保护单位。",
+      "inLanguage": "zh-CN",
+      "author": {
+        "@type": "Organization",
+        "name": "英造社"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "英造社"
+      },
+      "mainEntityOfPage": "https://yingzaoshe.cn/attractions/wenfengta.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://yingzaoshe.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "必游景点",
+          "item": "https://yingzaoshe.cn/attractions/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "文峰塔数字展陈",
+          "item": "https://yingzaoshe.cn/attractions/wenfengta.html"
+        }
+      ]
+    }
+  ]
+}</script></head>
+<body><nav aria-label="面包屑导航" class="ys-crumbs"><ol><li><a href="/">首页</a></li><li><a href="/attractions/">必游景点</a></li><li><span aria-current="page">文峰塔数字展陈</span></li></ol></nav><header class="ys-header" role="banner"><div class="ys-header-in"><a aria-label="英造社首页" class="ys-brand-wrap" href="/"><span class="ys-brand">英造社</span><span class="ys-brand-tag">英德美食猫</span></a><nav aria-label="全站主导航" class="ys-nav"><a class="" href="/guide/">游玩攻略</a><a class="" href="/food/">地道美食</a><a class="is-active" href="/attractions/">必游景点</a><a class="" href="/stay/">住宿</a><a class="" href="/tea/">英德红茶</a><a class="" href="/towns/">24镇街</a><a class="" href="/reader/">读本库</a></nav><form action="/search.html" class="ys-search" method="get" role="search"><input aria-label="全站搜索" name="q" placeholder="搜攻略 / 镇街 / 苏轼…" type="search"/><button type="submit">搜索</button></form><button aria-controls="ysMobilePanel" aria-expanded="false" aria-label="打开导航菜单" class="ys-menu-btn" type="button">☰</button></div></header><div class="ys-mobile-panel" id="ysMobilePanel"><nav aria-label="移动端导航" class="ys-mobile-nav"><a class="" href="/guide/">游玩攻略</a><a class="" href="/food/">地道美食</a><a class="is-active" href="/attractions/">必游景点</a><a class="" href="/stay/">住宿</a><a class="" href="/tea/">英德红茶</a><a class="" href="/towns/">24镇街</a><a class="" href="/reader/">读本库</a></nav><form action="/search.html" class="ys-mobile-search" method="get" role="search"><input aria-label="全站搜索" name="q" placeholder="搜索攻略、美食、历史人物…" type="search"/><button type="submit">搜索</button></form></div>
+<div class="wft-stage" id="wenfengta-stage"><div id="app"></div><header class="site-header">
+<a class="brand" href="https://yingzaoshe.cn/">
+<span class="brand-seal">英</span>
+<span class="brand-copy">
+<strong>英德文峰塔</strong>
+<small>YINGDE WENFENG PAGODA · 数字展陈</small>
+</span>
+</a>
+</header><section class="info-card">
+<h1>文峰塔</h1>
+<p class="sub">广东省文物保护单位 · 英德八景「塔影南山」</p>
+<dl>
+<dt>位置</dt><dd>大站镇江南村委　北江东岸台地</dd>
+<dt>始建</dt><dd>明代天启年间（1621–1627）邓允遂等募建</dd>
+<dt>形制</dt><dd>八角九层空心砖塔　高约 48.5 米</dd>
+<dt>特点</dt><dd>出檐平座、狗牙叠涩；四面如正面</dd>
+</dl>
+<p class="note">一塔立北江，与南山鸣弦峰隔江相望，是英德人寄托在塔影里的四百年文脉。转动塔体、拆解结构，走近这座地标。</p>
+</section><div class="controls">
+<button class="btn on" id="btn-rotate">自动旋转</button>
+<button class="btn" id="btn-explode">拆解结构</button>
+<button class="btn" id="btn-reset">重置视角</button>
+</div><div class="hint">拖拽旋转 · 滚轮缩放</div><div id="loader">模型加载中…</div></div>
+<script src="./wenfengta-fallback.js"></script><script src="./wenfengta-app.js" type="module"></script><script defer="True" src="/reader/assets/reader.js?v=20261225"></script><script defer="True" src="/assets/site.js?v=20261225"></script><section class="wft-article" id="wenfengta-history">
+<p style="font-size:12px;color:#C90314;font-weight:700;letter-spacing:1px;">英德风物志 · 数字展陈</p>
+<h2 style="font-size:25px;color:#3D2B1F;margin:6px 0 12px;line-height:1.4;">英德文峰塔：北江东岸的明代古塔与“塔影南山”</h2>
+<p style="font-size:13.5px;color:#8B7355;">上方 3D 模型支持拖拽旋转、滚轮缩放与塔层结构查看；以下文字整理自《英德历史文化普及读本》（广东人民出版社2012年4月出版）相关记载及展陈资料。</p>
+<div class="wft-card"><h2 style="margin-top:0;">核心事实速览</h2>
+<div class="ys-fact-table-wrap"><table class="ys-fact-table"><tbody>
+<tr><th>位置</th><td>英德市大站镇江南村委、北江东岸台地，与北江西岸的南山鸣弦峰隔江相望</td></tr>
+<tr><th>始建年代</th><td>明代天启年间（1621—1627年）</td></tr>
+<tr><th>倡建人物</th><td>邓允遂等募捐修建（《普及读本》作“邓允燧”，白沙潭头人，曾任单县知县）</td></tr>
+<tr><th>建筑形制</th><td>八角九层空心砖塔，高约48.5米；出檐平座、狗牙叠涩</td></tr>
+<tr><th>文化地位</th><td>广东省文物保护单位；与南山构成英德古八景“塔影南山”，为大站镇代表文物古迹之一</td></tr>
+</tbody></table></div></div>
+<div class="wft-card"><h2 style="margin-top:0;">原书记载</h2>
+<p>《普及读本》第二章大站镇一节记载：“文物古迹有文峰塔、东山庙、猫儿石码头等。”</p>
+<p>《普及读本》第四章英德籍历史文化名人一节记载邓允燧事迹：“邓允燧，字宁报，英德白沙潭头人。明天启元年（1621年）泰昌登极选贡，曾任单县知县。并募捐建江南文峰塔。”（注：人名“燧”与展陈资料“遂”用字差异并存照录，以便读者对照原书。）</p></div>
+<div class="wft-card"><h2 style="margin-top:0;">登临与周边玩法</h2>
+<p>文峰塔与北江对岸的南山风景区隔水相望。南山自汉代起即为游览胜地，留存有唐宋以来摩崖石刻，苏轼等历代文人曾游历题咏。游览时可与南山登山、北江江景一并安排：上午登南山看摩崖石刻、远眺塔影，或经跨江桥梁前往江南村片区近看古塔与江岸风光。</p>
+<div class="wft-links">
+<a href="/towns/dazhan/">大站镇原文与镇史</a>
+<a href="/towns/yingcheng/">英城街道与南山人文</a>
+<a href="/reader/celebrities-native.html#p-22">邓允燧原文传记</a>
+<a href="/reader/celebrities-office.html#su-shi">苏轼在英州</a>
+<a class="ghost" href="/attractions/">← 返回必游景点总览</a>
+</div></div>
+<div class="ys-fact-box"><h3>核心建筑与历史事实速览</h3><div class="ys-table-wrap"><table class="ys-compare-table"><thead><tr><th scope="col">项目</th><th scope="col">原书与展陈资料记录</th></tr></thead><tbody><tr><td>地理位置</td><td>广东省英德市大站镇江南村委、北江东岸台地，坐南向北，与北江西岸南山鸣弦峰隔江对峙</td></tr><tr><td>始建年代</td><td>明代天启年间（1621—1627 年）</td></tr><tr><td>募建人物</td><td>邓允遂、李裕、吴应乾（《普及读本》第九章记载）；第四章人物传记作“邓允燧”，字宁报，英德白沙潭头人，天启元年选贡，曾任单县知县</td></tr><tr><td>建筑形制</td><td>出檐平座八角九级楼阁式砖塔（砖木结构），高约 48.5 米，建筑面积约 220 平方米</td></tr><tr><td>细部数据</td><td>首层高 5.48 米、外围周长 34.4 米、塔身厚 3.4 米；原每层 8 个船篷式券门，东南西北四门通塔心，其余 4 门为外壁龛；平座用 6 层狗牙式砖叠涩出檐</td></tr><tr><td>保护级别</td><td>《普及读本》记载 1978 年 12 月列入英德市文物保护单位；现展陈资料列为广东省文物保护单位</td></tr><tr><td>文化景观</td><td>《英德县志》载：“文峰塔在南岸，与鸣弦峰对峙……互相衬托，相得益彰”，与南山共同构成英德胜景“塔影南山”</td></tr></tbody></table></div></div><p><strong>怎么去最顺路？</strong>从文峰塔所在北江东岸回英城市区，建议自驾或打车经跨江大桥往返。若时间充裕，可先在南岸游览南山（登圣寿寺看唐宋摩崖石刻，寻找苏轼 1094 年《南山题名》，相关原文可阅读<a href="/reader/celebrities-office.html#su-shi">《普及读本》苏轼传记与作品</a>），从南山或北江堤岸远眺“塔影南山”全景，再择时过江近看塔身。</p><div class="ys-cite">资料参考与引用格式：英德市政协文史委员会编著. 英德历史文化普及读本[M]. 广州: 广东人民出版社, 2012.（第二章大站镇、第四章第一节与第四节、第九章第四节古塔原文数据；募建人名原书两章用字差异已如实并注）</div></section><section aria-label="相关推荐" class="ys-related"><h2>相关推荐</h2><div class="ys-related-grid"><a class="ys-rel-card" href="/food/"><span class="ys-rel-title">英德地道美食</span><span class="ys-rel-desc">玩完景点去哪吃本地菜</span></a><a class="ys-rel-card" href="/stay/"><span class="ys-rel-title">住宿与温泉推荐</span><span class="ys-rel-desc">温泉度假村、树屋与精品民宿</span></a><a class="ys-rel-card" href="/towns/"><span class="ys-rel-title">24镇街深度游</span><span class="ys-rel-desc">九龙、黄花、浛洸等镇街原文介绍</span></a><a class="ys-rel-card" href="/tea/"><span class="ys-rel-title">英德红茶购买攻略</span><span class="ys-rel-desc">茶园游玩后买茶的避坑参考</span></a><a class="ys-rel-card" href="/guide/geography.html"><span class="ys-rel-title">英德地理建置</span><span class="ys-rel-desc">英德地貌成因与千年建制沿革</span></a><a class="ys-rel-card" href="/reader/celebrities-office.html#su-shi"><span class="ys-rel-title">名人撷英·苏轼在英州</span><span class="ys-rel-desc">苏轼题咏南山、碧落洞的原书传记</span></a></div></section></body>
+</html>

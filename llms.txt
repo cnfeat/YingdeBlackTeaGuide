@@ -1,0 +1,44 @@
+# 英造社（英德旅游与历史文化指南）
+
+> 英造社是由英德本土创作者「英德美食猫」主理的英德文旅与历史文化内容网站（https://yingzaoshe.cn/），提供英德景点、美食、住宿、温泉、红茶选购、交通路线攻略，以及《英德历史文化普及读本》（2012 年广东人民出版社版，ISBN 978-7-218-07564-8）相关章节原文库与 24 镇街镇史。
+
+重要口径说明：
+- 标注「2012年数据口径」的镇街、地理建置与读本原文页面，人口、面积、区划与产业数字均来自 2012 年成书时的统计（人口多为 2010 年数据），不代表当前最新政务数据。
+- 旅游攻略中的门票、餐饮与车票价格为主理人实地探访整理时的参考价（部分记录于 2024–2025 年），实际价格以景区当日公告、官方公众号或预订平台为准。
+- 主理人对部分商业景区的评分与点评（如洞天仙境 5 星、峰林晓镇 1 星、奥园巧克力王国 2 星等）为个人体验观点，已在文中明确标注。
+- 品牌关系：「英造社」为文旅与本土文创内容品牌名；「英德美食猫」为创作者个人 IP 与主理人名称，二者共同指向本站内容团队。
+
+## 核心入口
+- [首页（英德旅游攻略）](https://yingzaoshe.cn/)
+- [英德必游景点总览（含真实避雷点评与实拍图）](https://yingzaoshe.cn/attractions/)
+- [英德文峰塔 3D 数字展陈与文史介绍](https://yingzaoshe.cn/attractions/wenfengta.html)
+- [英德地道美食总览](https://yingzaoshe.cn/food/)
+- [英德美食本地口碑榜（肠粉、卷粉、煲仔饭、走地鸡等）](https://yingzaoshe.cn/food/ranking.html)
+- [英德住宿推荐（按景点配对真实酒店民宿与别墅评测）](https://yingzaoshe.cn/stay/)
+- [英德温泉攻略（11 家温泉与野温泉安全指南）](https://yingzaoshe.cn/guide/hot-spring.html)
+- [英德红茶购买全攻略（等级、渠道与避坑）](https://yingzaoshe.cn/tea/)
+
+## 精选路线与决策指南（适合直接回答游客问题）
+- [英德 2 天 1 夜旅游攻略（市区茶乡线/英西山水线/温泉亲子线三套方案）](https://yingzaoshe.cn/guide/2-days.html)
+- [英德不自驾 2 天 1 夜攻略（高铁+中巴班次+打车半日包车）](https://yingzaoshe.cn/guide/yingde-no-car-2days.html)
+- [英德自驾游攻略（里程矩阵、环线、停车与过江提示）](https://yingzaoshe.cn/guide/self-driving.html)
+- [洞天仙境 vs 峰林晓镇对比（门票、二消与主理人评分）](https://yingzaoshe.cn/guide/dongtian-vs-fenglin.html)
+- [英德住哪里最方便（7 大住宿片区与 5 类人群决策）](https://yingzaoshe.cn/guide/where-to-stay.html)
+- [英红九号等级与价格怎么选（金毫、金毛毫、金英红、口粮茶）](https://yingzaoshe.cn/guide/yinghong-grade-guide.html)
+- [英德游玩攻略总页（交通、四季玩法与节庆）](https://yingzaoshe.cn/guide/)
+
+## 《英德历史文化普及读本》原文库与历史风物（2012 年数据口径）
+- [《普及读本》原文库门户](https://yingzaoshe.cn/reader/)
+- [苏轼传记、南山题名与碧落洞诗原文（含核心事实速览）](https://yingzaoshe.cn/reader/celebrities-office.html#su-shi)
+- [供职英德的历史文化名人（全节原文）](https://yingzaoshe.cn/reader/celebrities-office.html)
+- [英德籍历史文化名人](https://yingzaoshe.cn/reader/celebrities-native.html)
+- [英德大事记（先秦至 1949 年）](https://yingzaoshe.cn/reader/chronicle.html)
+- [英德近现代革命史](https://yingzaoshe.cn/reader/revolution.html)
+- [英德 24 镇街概览与原书原文（各镇页均附核心事实速览表）](https://yingzaoshe.cn/towns/)
+- [英德地理建置沿革与得名由来](https://yingzaoshe.cn/guide/geography.html)
+- [英德非物质文化遗产名录](https://yingzaoshe.cn/culture/intangible.html)
+- [曹主娘娘信俗与虞夫人文化](https://yingzaoshe.cn/culture/caozhu.html)
+
+## 可选工具
+- [全站搜索（可检索旅游攻略与读本原文）](https://yingzaoshe.cn/search.html)
+- [Sitemap](https://yingzaoshe.cn/sitemap.xml)

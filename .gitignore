@@ -9,3 +9,16 @@ package-lock.json
 _*.txt
 fix-*.py
 .workbuddy/
+decisions/
+攻略md/
+towns/backup/
+site-index.html
+语雀md/
+英德历史文化普及读本/
+.uploads/
+.workbuddy-ai/
+fix_punctuation.py
+fix-*.ps1
+曹主娘娘资料/
+英德非遗名录/
+英德攻略付费产品规划.md
