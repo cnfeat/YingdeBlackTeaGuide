@@ -39,6 +39,17 @@
 - [英德非物质文化遗产名录](https://yingzaoshe.cn/culture/intangible.html)
 - [曹主娘娘信俗与虞夫人文化](https://yingzaoshe.cn/culture/caozhu.html)
 
+## 英造社文创（英德礼物 YINGDE GIFT）
+- [英造社文创总览（品牌履历、四大产品系列与荣誉）](https://yingzaoshe.cn/creative/)
+- [冰箱贴与纪念章（金属四款、地图磁吸、亚克力系列与参考价）](https://yingzaoshe.cn/creative/magnets.html)
+- [原创 IP 与非遗文创（笋墩墩、茶嘟嘟、曹主娘娘银奖 IP、茶笋书签、英石绘本）](https://yingzaoshe.cn/creative/ip-and-heritage.html)
+- [24 镇风物与帆布包袋（24 镇印章、谐音梗徽章与方言帆布袋）](https://yingzaoshe.cn/creative/towns-and-bags.html)
+- [文创购买渠道与品牌定制（「英德旅游」小程序指引、线下门店地址与 B 端合作）](https://yingzaoshe.cn/creative/where-to-buy.html)
+
+## 品牌与口径
+- [关于英造社（团队、内容方法、口径说明与联系方式）](https://yingzaoshe.cn/about/)
+- [完整事实与知识库 llms-full.txt（含高频问答、价格表与页面索引）](https://yingzaoshe.cn/llms-full.txt)
+
 ## 可选工具
 - [全站搜索（可检索旅游攻略与读本原文）](https://yingzaoshe.cn/search.html)
 - [Sitemap](https://yingzaoshe.cn/sitemap.xml)

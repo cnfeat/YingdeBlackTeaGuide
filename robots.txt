@@ -1,4 +1,103 @@
+# 英造社 yingzaoshe.cn — robots.txt
+# 全站内容欢迎搜索引擎与 AI 检索/问答产品抓取与引用。
+# LLM 友好入口：
+#   https://yingzaoshe.cn/llms.txt
+#   https://yingzaoshe.cn/llms-full.txt
+# 站点地图：https://yingzaoshe.cn/sitemap.xml
+
 User-agent: *
+Allow: /
+Disallow: /decisions/
+Disallow: /reader/assets/
+
+# ---- 传统搜索引擎 ----
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+User-agent: Shenma
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# ---- AI 搜索与问答爬虫 ----
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: AI2Bot
+Allow: /
+
+User-agent: DuckAssistBot
 Allow: /
 
 Sitemap: https://yingzaoshe.cn/sitemap.xml
+Sitemap: https://yingzaoshe.cn/sitemap-images.xml
