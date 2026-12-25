@@ -24,6 +24,9 @@
         window._hmt.push(['_trackEvent', category, action, label || '']);
       }
     } catch (e) {}
+    try {
+      if (typeof window.__ga4Track === 'function') window.__ga4Track(category, action, label || '');
+    } catch (e) {}
   }
 
   function textOf(el, max) {
