@@ -28,7 +28,7 @@ html.ys-hdr.ys-tight-hero .hero { padding-top: 24px !important; }
 .ys-brand-tag { font-size: 11px; color: var(--ys-muted); font-weight: 500; }
 .ys-nav { display: flex; align-items: center; gap: 2px; margin-left: 6px; }
 .ys-nav a {
-  display: inline-block; padding: 6px 10px; border-radius: 16px;
+  display: inline-block; padding: 6px 8px; border-radius: 16px;
   font-size: 13.5px; color: var(--ys-text); text-decoration: none; white-space: nowrap;
   transition: background .15s, color .15s;
 }
@@ -68,7 +68,7 @@ html.ys-hdr.ys-tight-hero .hero { padding-top: 24px !important; }
 .ys-mobile-search input { flex: 1; border: 0; outline: none; padding: 10px 14px; font-size: 14px; background: transparent; }
 .ys-mobile-search button { border: 0; background: var(--ys-accent); color: #fff; padding: 0 18px; font-size: 14px; cursor: pointer; }
 
-@media (max-width: 1024px) {
+@media (max-width: 1080px) {
   .ys-nav { display: none; }
   .ys-menu-btn { display: block; }
 }

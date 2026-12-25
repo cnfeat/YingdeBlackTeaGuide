@@ -524,13 +524,73 @@ body {
   .nav-card .icon { font-size: 28px; }
   .nav-card .title { font-size: 15px; }
 }
+
+
+/* ===== 首页文创品牌旗舰专区 ===== */
+.hero-badge-link, a.hero-badge { text-decoration: none; cursor: pointer; }
+.hero-cta-row { display: flex; justify-content: center; gap: 12px; margin-top: 22px; flex-wrap: wrap; }
+.hero-cta-btn { display: inline-flex; align-items: center; justify-content: center; padding: 10px 20px; border-radius: 24px; font-size: 14px; font-weight: 700; text-decoration: none; transition: all .2s; }
+.hero-cta-btn.primary { background: #C90314; color: #fff !important; box-shadow: 0 4px 14px rgba(201,3,20,.22); }
+.hero-cta-btn.ghost { background: #fff; color: #C90314 !important; border: 1.5px solid #F0C8C8; }
+.hero-cta-btn:hover { transform: translateY(-1px); }
+.home-creative-hub {
+  position: relative;
+  margin: 4px 0 22px;
+  padding: 24px 20px 20px;
+  border-radius: 18px;
+  background: linear-gradient(150deg, #FFF3F1 0%, #FFFFFF 52%, #FFF8ED 100%);
+  border: 2px solid #C90314;
+  box-shadow: 0 10px 28px rgba(201, 3, 20, 0.08);
+  overflow: hidden;
+}
+.home-creative-hub::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #C90314, #E86A5B, #D4A24C); }
+.hc-top { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+.hc-logo-box { flex-shrink: 0; width: 150px; background: #fff; border: 1px solid #F5E3E3; border-radius: 12px; padding: 10px; display: flex; align-items: center; justify-content: center; }
+.hc-logo-box img.hc-logo { width: 100% !important; height: auto !important; object-fit: contain; display: block; margin: 0; }
+.hc-head-text { flex: 1; min-width: 0; }
+.hc-kicker { font-size: 11.5px; font-weight: 700; color: #B8860B; letter-spacing: .5px; margin-bottom: 3px; }
+.hc-title { font-size: 22px; font-weight: 800; color: #C90314; margin: 0 0 4px; line-height: 1.3; }
+.hc-sub { font-size: 13px; color: #7A6655; line-height: 1.65; margin: 0; }
+.hc-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.hc-badges span { font-size: 12px; font-weight: 600; color: #A51F2B; background: rgba(255,255,255,.88); border: 1px solid #F4D2D2; border-radius: 20px; padding: 4px 10px; }
+.hc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+.hc-card { display: flex; flex-direction: column; background: #fff; border: 1px solid #F0E0E0; border-radius: 12px; overflow: hidden; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+.hc-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(201,3,20,.12); border-color: #E8A5A5; }
+.hc-card-img { width: 100%; aspect-ratio: 1 / 1; background: #FBF7F2; overflow: hidden; }
+.hc-card-img img { width: 100% !important; height: 100% !important; object-fit: cover; display: block; margin: 0 !important; }
+.hc-card-img.hc-contain img { object-fit: cover; }
+.hc-card-img.hc-duo { display: flex; align-items: center; justify-content: center; padding: 6px; gap: 2px; }
+.hc-card-img.hc-duo img { width: 50% !important; height: 100% !important; object-fit: contain !important; }
+.hc-card-body { padding: 10px 10px 12px; display: flex; flex-direction: column; flex: 1; }
+.hc-card-tag { font-size: 10.5px; color: #C90314; font-weight: 700; margin-bottom: 2px; }
+.hc-card-body h3 { font-size: 14px; font-weight: 700; color: #3D2B1F; margin: 0 0 4px; line-height: 1.3; }
+.hc-card-body p { font-size: 11px; color: #8B7355; line-height: 1.45; margin: 0 0 8px; flex: 1; }
+.hc-price { font-size: 11px; font-weight: 700; color: #C90314; }
+.hc-buy-bar { background: rgba(255,255,255,.85); border: 1px solid #F3DCDC; border-radius: 12px; padding: 14px 16px; }
+.hc-buy-info p { margin: 0 0 5px; font-size: 12.5px; color: #5B4A3A; line-height: 1.6; }
+.hc-buy-info p:last-child { margin-bottom: 0; }
+.hc-buy-info strong { color: #3D2B1F; }
+.hc-buy-btns { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+.hc-btn-main { flex: 1; text-align: center; background: #C90314; color: #fff !important; padding: 10px 14px; border-radius: 22px; font-size: 14px; font-weight: 700; text-decoration: none; min-width: 180px; }
+.hc-btn-sub { flex: 1; text-align: center; background: #fff; color: #C90314 !important; border: 1px solid #E8B4B8; padding: 9px 14px; border-radius: 22px; font-size: 13px; font-weight: 700; text-decoration: none; min-width: 160px; }
+@media (max-width: 640px) {
+  .home-creative-hub { padding: 20px 14px 14px; margin-top: 0; }
+  .hc-top { flex-direction: column; text-align: center; gap: 10px; }
+  .hc-logo-box { width: 168px; }
+  .hc-title { font-size: 20px; }
+  .hc-badges { justify-content: center; gap: 6px; }
+  .hc-badges span { font-size: 11px; padding: 3px 8px; }
+  .hc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .hc-card-body h3 { font-size: 14.5px; }
+  .hc-card-body p { font-size: 11.5px; }
+}
 </style>
-<link href="/assets/site.css?v=20261225c" rel="stylesheet"/></head>
-<body><header class="ys-header" role="banner"><div class="ys-header-in"><a aria-label="英造社首页" class="ys-brand-wrap" href="/"><span class="ys-brand">英造社</span><span class="ys-brand-tag">英德美食猫</span></a><nav aria-label="全站主导航" class="ys-nav"><a class="" href="/guide/">游玩攻略</a><a class="" href="/food/">地道美食</a><a class="" href="/attractions/">必游景点</a><a class="" href="/stay/">住宿</a><a class="" href="/tea/">英德红茶</a><a class="" href="/towns/">24镇街</a><a class="" href="/reader/">读本库</a></nav><form action="/search.html" class="ys-search" method="get" role="search"><input aria-label="全站搜索" name="q" placeholder="搜攻略 / 镇街 / 苏轼…" type="search"/><button type="submit">搜索</button></form><button aria-controls="ysMobilePanel" aria-expanded="false" aria-label="打开导航菜单" class="ys-menu-btn" type="button">☰</button></div></header><div class="ys-mobile-panel" id="ysMobilePanel"><nav aria-label="移动端导航" class="ys-mobile-nav"><a class="" href="/guide/">游玩攻略</a><a class="" href="/food/">地道美食</a><a class="" href="/attractions/">必游景点</a><a class="" href="/stay/">住宿</a><a class="" href="/tea/">英德红茶</a><a class="" href="/towns/">24镇街</a><a class="" href="/reader/">读本库</a></nav><form action="/search.html" class="ys-mobile-search" method="get" role="search"><input aria-label="全站搜索" name="q" placeholder="搜索攻略、美食、历史人物…" type="search"/><button type="submit">搜索</button></form></div>
+<link href="/assets/site.css?v=20261225d" rel="stylesheet"/></head>
+<body><header class="ys-header" role="banner"><div class="ys-header-in"><a aria-label="英造社首页" class="ys-brand-wrap" href="/"><span class="ys-brand">英造社</span><span class="ys-brand-tag">英德美食猫</span></a><nav aria-label="全站主导航" class="ys-nav"><a href="/guide/">游玩攻略</a><a href="/food/">地道美食</a><a href="/attractions/">必游景点</a><a href="/stay/">住宿</a><a href="/tea/">英德红茶</a><a href="/creative/">文创礼物</a><a href="/towns/">24镇街</a><a href="/reader/">读本库</a></nav><form action="/search.html" class="ys-search" method="get" role="search"><input aria-label="全站搜索" name="q" placeholder="搜攻略 / 镇街 / 苏轼…" type="search"/><button type="submit">搜索</button></form><button aria-controls="ysMobilePanel" aria-expanded="false" aria-label="打开导航菜单" class="ys-menu-btn" type="button">☰</button></div></header><div class="ys-mobile-panel" id="ysMobilePanel"><nav aria-label="移动端导航" class="ys-mobile-nav"><a href="/guide/">游玩攻略</a><a href="/food/">地道美食</a><a href="/attractions/">必游景点</a><a href="/stay/">住宿</a><a href="/tea/">英德红茶</a><a href="/creative/">文创礼物</a><a href="/towns/">24镇街</a><a href="/reader/">读本库</a></nav><form action="/search.html" class="ys-mobile-search" method="get" role="search"><input aria-label="全站搜索" name="q" placeholder="搜索攻略、美食、历史人物…" type="search"/><button type="submit">搜索</button></form></div>
 <div class="container">
 <!-- Hero -->
 <section class="hero">
-<div class="hero-badge">英德首家本土文创品牌</div>
+<a class="hero-badge" href="/creative/" style="text-decoration:none;display:inline-block;">英德首个本土原创文创品牌 · 逛英造社文创 →</a>
 <h1>英德旅游攻略</h1>
 <p class="tagline">英造社 · 本地人吃喝玩乐与历史风物指南</p>
 <p class="desc">第一次来英德怎么玩？景点、美食、住宿、红茶与千年文史<br/>一站式本地攻略，由创作者「英德美食猫」实地整理</p>
@@ -547,16 +607,80 @@ body {
 <div class="num">5+</div>
 <div class="label">精品路线</div>
 </div>
+</div><div class="hero-cta-row"><a class="hero-cta-btn primary" href="/creative/">🎁 英德文创手信专区</a><a class="hero-cta-btn ghost" href="/guide/2-days.html">🗺️ 第一次来英德 2 日游</a></div>
+</section><section aria-label="英造社文创手信专区" class="home-creative-hub" id="home-creative">
+<div class="hc-top">
+<div class="hc-logo-box">
+<img alt="英造社官方标志：英德文创伴手礼（含笋墩墩与茶嘟嘟IP形象）" class="hc-logo" decoding="async" height="185" loading="eager" src="/images/creative/yingshe-logo.webp" width="491"/>
+</div>
+<div class="hc-head-text">
+<div class="hc-kicker">英德礼物 YINGDE GIFT · 本站自有文创品牌</div>
+<h2 class="hc-title">把英德做成拿得出手的手信</h2>
+<p class="hc-sub">文峰塔、英红九号、曹主娘娘和 24 镇烟火，被英造社做成了冰箱贴、书签、印章与帆布包。</p>
+</div>
+</div>
+<div class="hc-badges">
+<span>📺 央视《山水间的家》出镜</span>
+<span>🏆 2025文创大赛 2 项银奖</span>
+<span>©️ 8 项作品版权登记</span>
+</div>
+<div class="hc-grid">
+<a class="hc-card" href="/creative/magnets.html">
+<div class="hc-card-img"><img alt="文峰塔金属冰箱贴包装正面与实景对比" class="" decoding="async" height="531" loading="lazy" src="/images/creative/metal-magnet-wenfengta-front.webp" width="398"/></div>
+<div class="hc-card-body">
+<div class="hc-card-tag">明星单品 · 金属质感</div>
+<h3>城市金属冰箱贴</h3>
+<p>文峰塔、红茶、茶厂、火麒麟</p>
+<span class="hc-price">小程序参考 ¥35 起 →</span>
+</div>
+</a>
+<a class="hc-card" href="/creative/ip-and-heritage.html">
+<div class="hc-card-img hc-contain"><img alt="曹主娘娘银奖IP系列延展插画「乘风破浪」：蓝色海浪中的帆船与锦鲤，题字「乘风破浪」" class="" decoding="async" height="1067" loading="lazy" src="/images/creative/caozhu-card-01.webp" width="800"/></div>
+<div class="hc-card-body">
+<div class="hc-card-tag">2025 银奖非遗 IP</div>
+<h3>曹主娘娘文创</h3>
+<p>12 款祝福插画与非遗周边</p>
+<span class="hc-price">看全系列画廊 →</span>
+</div>
+</a>
+<a class="hc-card" href="/creative/ip-and-heritage.html">
+<div class="hc-card-img hc-duo"><img alt="英造社原创IP形象笋墩墩：背着绿色竹笋背包的卡通形象" class="" decoding="async" height="526" loading="lazy" src="/images/creative/ip-sundundun.webp" width="494"/><img alt="英造社原创IP形象茶嘟嘟：头顶嫩芽的红色小茶壶卡通形象" class="" decoding="async" height="526" loading="lazy" src="/images/creative/ip-chadudu.webp" width="455"/></div>
+<div class="hc-card-body">
+<div class="hc-card-tag">原创吉祥物 IP</div>
+<h3>笋墩墩 &amp; 茶嘟嘟</h3>
+<p>亚克力磁贴与茶笋书签</p>
+<span class="hc-price">认识两个小家伙 →</span>
+</div>
+</a>
+<a class="hc-card" href="/creative/towns-and-bags.html">
+<div class="hc-card-img"><img alt="四款英德主题山水帆布袋挂墙展示：英德款望埠了你款我英城你款来到英德一定行款" class="" decoding="async" height="537" loading="lazy" src="/images/creative/tote-bags-four-designs-wall.webp" width="716"/></div>
+<div class="hc-card-body">
+<div class="hc-card-tag">镇街烟火 · 方言梗</div>
+<h3>24 镇印章与帆布包</h3>
+<p>「来到英德一定行」等款式</p>
+<span class="hc-price">包袋参考 ¥35 →</span>
+</div>
+</a>
+</div>
+<div class="hc-buy-bar">
+<div class="hc-buy-info">
+<p><strong>🛒 线上买：</strong>微信搜小程序<strong>「英德旅游」</strong>进入文创专区（店铺「英德文创英造社」）</p>
+<p><strong>🏪 线下逛：</strong>新华书店（合地广场）· 开心时光书店 · 英德供销社 · 英九庄园</p>
+</div>
+<div class="hc-buy-btns">
+<a class="hc-btn-main" href="/creative/">进入英造社文创馆 →</a>
+<a class="hc-btn-sub" href="/creative/where-to-buy.html">参考价目表与门店地址</a>
+</div>
 </div>
 </section>
 <!-- Navigation Grid -->
-<section class="reader-promo-banner" style="margin:0 0 24px;"><a href="/reader/" style="display:block;background:linear-gradient(135deg,#FFF0F0,#FFFFFF);border:1.5px solid #C90314;border-radius:12px;padding:18px 20px;text-decoration:none;color:#3D2B1F;"><div style="font-size:12px;color:#C90314;font-weight:700;margin-bottom:4px;">📚 权威文献原文库</div><div style="font-size:19px;font-weight:700;color:#3D2B1F;margin-bottom:6px;">《英德历史文化普及读本》原文库</div><div style="font-size:13.5px;color:#8B7355;line-height:1.65;">英德市政协文史委员会编著，广东人民出版社2012年4月出版。收录第四章名人撷英（含苏轼）、第五章近现代革命史、第六章百业进程与英德大事记原文及原书图照，支持全文检索；24镇街与地理建置页均为2012年数据口径。</div><div style="margin-top:10px;font-size:13px;color:#C90314;font-weight:600;">进入原文库检索阅读 →</div></a></section><section class="section" id="home-photo-strip" style="margin-bottom:10px;"><div style="display:flex;align-items:center;justify-content:space-between;margin:0 0 10px;"><span style="font-size:13px;font-weight:700;color:#8B7355;letter-spacing:1px;">— 实拍英德 · 点击看攻略 —</span><a href="/attractions/" style="font-size:12px;color:#C90314;text-decoration:none;">全部实拍景点 →</a></div><div class="home-photo-4"><a class="home-photo-card" href="/attractions/"><div class="home-photo-frame"><img alt="英德英西峰林田园与喀斯特峰丛全景实拍" decoding="async" height="641" loading="lazy" src="/images/attractions/yingxi-fenglin-tianyuan-pano.webp" width="960"/></div><span class="home-photo-cap"><strong>英西峰林</strong><small>山水风光</small></span></a><a class="home-photo-card" href="/food/"><div class="home-photo-frame"><img alt="英德白切清远鸡皮脆肉嫩配姜葱蘸料实拍" decoding="async" height="692" loading="lazy" src="/images/food/baiqieji-qingyuanji-dip.webp" width="692"/></div><span class="home-photo-cap"><strong>清远走地鸡</strong><small>地道美食</small></span></a><a class="home-photo-card" href="/tea/"><div class="home-photo-frame"><img alt="英德红茶英红九号干茶条索金毫实拍" decoding="async" height="750" loading="lazy" src="/images/tea/yinghong-jiuhao-gancha-tiao-suo.webp" width="1000"/></div><span class="home-photo-cap"><strong>英德红茶</strong><small>英红九号</small></span></a><a class="home-photo-card" href="/guide/2-days.html"><div class="home-photo-frame"><img alt="英德英红镇红旗茶厂红砖拱廊厂房外观" decoding="async" height="519" loading="lazy" src="/images/attractions/hongqi-tea-factory.webp" width="692"/></div><span class="home-photo-cap"><strong>红旗茶厂</strong><small>茶乡风物</small></span></a></div></section><section class="nav-section"><div class="nav-section-title">🧭 场景一：第一次来英德（看路线与落脚点）</div><div class="nav-grid"><a class="nav-card featured" href="/attractions/"><span class="icon">🏔️</span><div class="title">必游景点总览</div><div class="desc">收费与免费景点真实点评</div></a><a class="nav-card featured" href="/guide/2-days.html"><span class="icon">🗺️</span><div class="title">2 天 1 夜攻略</div><div class="desc">市区线/英西线/温泉线</div></a><a class="nav-card featured" href="/guide/yingde-no-car-2days.html"><span class="icon">🚄</span><div class="title">不自驾两天一夜</div><div class="desc">中巴班次+打车方案</div></a><a class="nav-card" href="/guide/self-driving.html"><span class="icon">🚗</span><div class="title">自驾游攻略</div><div class="desc">里程矩阵与环线停车</div></a><a class="nav-card featured" href="/stay/"><span class="icon">🏡</span><div class="title">住宿推荐</div><div class="desc">按景点配对真实酒店</div></a><a class="nav-card" href="/guide/where-to-stay.html"><span class="icon">📍</span><div class="title">英德住哪里方便</div><div class="desc">按区域对比落脚点</div></a><a class="nav-card" href="/guide/dongtian-vs-fenglin.html"><span class="icon">⚖️</span><div class="title">洞天 vs 峰林</div><div class="desc">英西两大景区怎么选</div></a><a class="nav-card" href="/guide/"><span class="icon">🧭</span><div class="title">游玩攻略总页</div><div class="desc">四季玩法与节庆日历</div></a></div></section><section class="nav-section"><div class="nav-section-title">🍜 场景二：本地风味与度假（吃什么、怎么放松）</div><div class="nav-grid"><a class="nav-card featured" href="/food/"><span class="icon">🍜</span><div class="title">地道美食</div><div class="desc">招牌菜图鉴与产区地图</div></a><a class="nav-card featured" href="/food/ranking.html"><span class="icon">🏆</span><div class="title">美食口碑榜</div><div class="desc">肠粉、卷粉、煲仔饭老店</div></a><a class="nav-card featured" href="/tea/"><span class="icon">🍵</span><div class="title">英德红茶</div><div class="desc">英红九号等级与买茶避坑</div></a><a class="nav-card" href="/guide/yinghong-grade-guide.html"><span class="icon">📊</span><div class="title">英红九号等级指南</div><div class="desc">金毫/金毛毫怎么选</div></a><a class="nav-card featured" href="/guide/hot-spring.html"><span class="icon">♨️</span><div class="title">温泉攻略</div><div class="desc">11 家温泉与野温泉安全</div></a><a class="nav-card" href="/guide/camping.html"><span class="icon">⛺</span><div class="title">露营玩水</div><div class="desc">溯溪、漂流与营地合集</div></a><a class="nav-card" href="/guide/family-travel.html"><span class="icon">👨‍👩‍👧</span><div class="title">亲子游</div><div class="desc">研学采茶与遛娃路线</div></a><a class="nav-card" href="/guide/nightlife.html"><span class="icon">🌙</span><div class="title">夜生活</div><div class="desc">宵夜、烧烤与糖水地图</div></a></div></section><section class="nav-section"><div class="nav-section-title">📖 场景三：历史人文与本土品牌（读史、风土与文创）</div><div class="nav-grid"><a class="nav-card featured" href="/reader/"><span class="icon">📖</span><div class="title">普及读本原文库</div><div class="desc">名人（含苏轼）·革命史·大事记</div></a><a class="nav-card featured" href="/towns/"><span class="icon">🏘️</span><div class="title">24 镇街故事</div><div class="desc">各镇概述原文与 2012 口径</div></a><a class="nav-card featured" href="/culture/caozhu.html"><span class="icon">🏮</span><div class="title">曹主娘娘</div><div class="desc">英德千年非遗·北江女神</div></a><a class="nav-card" href="/culture/intangible.html"><span class="icon">🎭</span><div class="title">英德非遗</div><div class="desc">各级非遗项目名录</div></a><a class="nav-card" href="/culture/folklore.html"><span class="icon">🎊</span><div class="title">民俗文化</div><div class="desc">方言、节庆、舞狮与山歌</div></a><a class="nav-card" href="/culture/heritage.html"><span class="icon">🏛️</span><div class="title">文化遗产</div><div class="desc">蓬莱寺塔、古桥与石刻</div></a><a class="nav-card" href="/guide/geography.html"><span class="icon">📜</span><div class="title">地理建置沿革</div><div class="desc">千年建置与地名由来</div></a><a class="nav-card" href="/creative/"><span class="icon">🎨</span><div class="title">英造社文创</div><div class="desc">英德礼物·冰箱贴与非遗文创</div></a></div></section>
+<section class="reader-promo-banner" style="margin:0 0 24px;"><a href="/reader/" style="display:block;background:linear-gradient(135deg,#FFF0F0,#FFFFFF);border:1.5px solid #C90314;border-radius:12px;padding:18px 20px;text-decoration:none;color:#3D2B1F;"><div style="font-size:12px;color:#C90314;font-weight:700;margin-bottom:4px;">📚 权威文献原文库</div><div style="font-size:19px;font-weight:700;color:#3D2B1F;margin-bottom:6px;">《英德历史文化普及读本》原文库</div><div style="font-size:13.5px;color:#8B7355;line-height:1.65;">英德市政协文史委员会编著，广东人民出版社2012年4月出版。收录第四章名人撷英（含苏轼）、第五章近现代革命史、第六章百业进程与英德大事记原文及原书图照，支持全文检索；24镇街与地理建置页均为2012年数据口径。</div><div style="margin-top:10px;font-size:13px;color:#C90314;font-weight:600;">进入原文库检索阅读 →</div></a></section><section class="section" id="home-photo-strip" style="margin-bottom:10px;"><div style="display:flex;align-items:center;justify-content:space-between;margin:0 0 10px;"><span style="font-size:13px;font-weight:700;color:#8B7355;letter-spacing:1px;">— 实拍英德 · 点击看攻略 —</span><a href="/attractions/" style="font-size:12px;color:#C90314;text-decoration:none;">全部实拍景点 →</a></div><div class="home-photo-4"><a class="home-photo-card" href="/attractions/"><div class="home-photo-frame"><img alt="英德英西峰林田园与喀斯特峰丛全景实拍" decoding="async" height="641" loading="lazy" src="/images/attractions/yingxi-fenglin-tianyuan-pano.webp" width="960"/></div><span class="home-photo-cap"><strong>英西峰林</strong><small>山水风光</small></span></a><a class="home-photo-card" href="/food/"><div class="home-photo-frame"><img alt="英德白切清远鸡皮脆肉嫩配姜葱蘸料实拍" decoding="async" height="692" loading="lazy" src="/images/food/baiqieji-qingyuanji-dip.webp" width="692"/></div><span class="home-photo-cap"><strong>清远走地鸡</strong><small>地道美食</small></span></a><a class="home-photo-card" href="/tea/"><div class="home-photo-frame"><img alt="英德红茶英红九号干茶条索金毫实拍" decoding="async" height="750" loading="lazy" src="/images/tea/yinghong-jiuhao-gancha-tiao-suo.webp" width="1000"/></div><span class="home-photo-cap"><strong>英德红茶</strong><small>英红九号</small></span></a><a class="home-photo-card" href="/guide/2-days.html"><div class="home-photo-frame"><img alt="英德英红镇红旗茶厂红砖拱廊厂房外观" decoding="async" height="519" loading="lazy" src="/images/attractions/hongqi-tea-factory.webp" width="692"/></div><span class="home-photo-cap"><strong>红旗茶厂</strong><small>茶乡风物</small></span></a></div></section><section class="nav-section"><div class="nav-section-title">🧭 场景一：第一次来英德（看路线与落脚点）</div><div class="nav-grid"><a class="nav-card featured" href="/attractions/"><span class="icon">🏔️</span><div class="title">必游景点总览</div><div class="desc">收费与免费景点真实点评</div></a><a class="nav-card featured" href="/guide/2-days.html"><span class="icon">🗺️</span><div class="title">2 天 1 夜攻略</div><div class="desc">市区线/英西线/温泉线</div></a><a class="nav-card featured" href="/guide/yingde-no-car-2days.html"><span class="icon">🚄</span><div class="title">不自驾两天一夜</div><div class="desc">中巴班次+打车方案</div></a><a class="nav-card" href="/guide/self-driving.html"><span class="icon">🚗</span><div class="title">自驾游攻略</div><div class="desc">里程矩阵与环线停车</div></a><a class="nav-card featured" href="/stay/"><span class="icon">🏡</span><div class="title">住宿推荐</div><div class="desc">按景点配对真实酒店</div></a><a class="nav-card" href="/guide/where-to-stay.html"><span class="icon">📍</span><div class="title">英德住哪里方便</div><div class="desc">按区域对比落脚点</div></a><a class="nav-card" href="/guide/dongtian-vs-fenglin.html"><span class="icon">⚖️</span><div class="title">洞天 vs 峰林</div><div class="desc">英西两大景区怎么选</div></a><a class="nav-card" href="/guide/"><span class="icon">🧭</span><div class="title">游玩攻略总页</div><div class="desc">四季玩法与节庆日历</div></a></div></section><section class="nav-section"><div class="nav-section-title">🍜 场景二：本地风味与度假（吃什么、怎么放松）</div><div class="nav-grid"><a class="nav-card featured" href="/food/"><span class="icon">🍜</span><div class="title">地道美食</div><div class="desc">招牌菜图鉴与产区地图</div></a><a class="nav-card featured" href="/food/ranking.html"><span class="icon">🏆</span><div class="title">美食口碑榜</div><div class="desc">肠粉、卷粉、煲仔饭老店</div></a><a class="nav-card featured" href="/tea/"><span class="icon">🍵</span><div class="title">英德红茶</div><div class="desc">英红九号等级与买茶避坑</div></a><a class="nav-card" href="/guide/yinghong-grade-guide.html"><span class="icon">📊</span><div class="title">英红九号等级指南</div><div class="desc">金毫/金毛毫怎么选</div></a><a class="nav-card featured" href="/guide/hot-spring.html"><span class="icon">♨️</span><div class="title">温泉攻略</div><div class="desc">11 家温泉与野温泉安全</div></a><a class="nav-card" href="/guide/camping.html"><span class="icon">⛺</span><div class="title">露营玩水</div><div class="desc">溯溪、漂流与营地合集</div></a><a class="nav-card" href="/guide/family-travel.html"><span class="icon">👨‍👩‍👧</span><div class="title">亲子游</div><div class="desc">研学采茶与遛娃路线</div></a><a class="nav-card" href="/guide/nightlife.html"><span class="icon">🌙</span><div class="title">夜生活</div><div class="desc">宵夜、烧烤与糖水地图</div></a></div></section><section class="nav-section"><div class="nav-section-title">📖 场景三：历史人文与本土品牌（读史、风土与文创）</div><div class="nav-grid"><a class="nav-card featured" href="/reader/"><span class="icon">📖</span><div class="title">普及读本原文库</div><div class="desc">名人（含苏轼）·革命史·大事记</div></a><a class="nav-card featured" href="/towns/"><span class="icon">🏘️</span><div class="title">24 镇街故事</div><div class="desc">各镇概述原文与 2012 口径</div></a><a class="nav-card featured" href="/culture/caozhu.html"><span class="icon">🏮</span><div class="title">曹主娘娘</div><div class="desc">英德千年非遗·北江女神</div></a><a class="nav-card" href="/culture/intangible.html"><span class="icon">🎭</span><div class="title">英德非遗</div><div class="desc">各级非遗项目名录</div></a><a class="nav-card" href="/culture/folklore.html"><span class="icon">🎊</span><div class="title">民俗文化</div><div class="desc">方言、节庆、舞狮与山歌</div></a><a class="nav-card" href="/culture/heritage.html"><span class="icon">🏛️</span><div class="title">文化遗产</div><div class="desc">蓬莱寺塔、古桥与石刻</div></a><a class="nav-card" href="/guide/geography.html"><span class="icon">📜</span><div class="title">地理建置沿革</div><div class="desc">千年建置与地名由来</div></a><a class="nav-card" href="/creative/magnets.html"><span class="icon">🧲</span><div class="title">英德文创冰箱贴</div><div class="desc">文峰塔、红茶明星手信</div></a></div></section>
 <!-- Featured Content -->
 <section class="featured-section">
 <div class="section-header">
 <h2>🔥 热门推荐</h2>
 <span style="font-size:12px;color:var(--text3);">📅 2026年6月更新</span>
-</div><a class="content-card" href="/guide/dongtian-vs-fenglin.html"><div class="card-title">洞天仙境 vs 峰林晓镇：英西两大景点到底去哪个？</div><div class="card-desc">门票、二次消费、游玩时长、主理人真实评分与顺路串联对比。</div><div class="card-meta"><span class="card-tag tag-hot">新专题</span><span class="card-tag tag-guide">英西对比</span>英造社 · 英德美食猫整理</div></a><a class="content-card" href="/guide/where-to-stay.html"><div class="card-title">英德住哪里最方便？按行程选区域的决策指南</div><div class="card-desc">市区、英西、奥园、横石塘茶园、连江口各片区住宿优缺点全拆解。</div><div class="card-meta"><span class="card-tag tag-hot">住宿决策</span><span class="card-tag tag-guide">住哪里</span>英造社 · 英德美食猫整理</div></a><a class="content-card" href="/guide/yinghong-grade-guide.html"><div class="card-title">英红九号等级怎么分？金毫、金毛毫与口粮茶对照</div><div class="card-desc">依据地方标准 DB4418/T 0001—2018 梳理等级、采摘标准与价位。</div><div class="card-meta"><span class="card-tag tag-hot">买茶指南</span><span class="card-tag tag-guide">英红九号</span>英造社 · 英德美食猫整理</div></a><a class="content-card" href="/guide/yingde-no-car-2days.html"><div class="card-title">不自驾玩转英德 2 天 1 夜：高铁+中巴+打车实操</div><div class="card-desc">城西客运站去九龙 6 班时刻、23 元票价与换乘细节全部写明。</div><div class="card-meta"><span class="card-tag tag-hot">实用工具</span><span class="card-tag tag-guide">不自驾</span>英造社 · 英德美食猫整理</div></a>
+</div><a class="content-card" href="/creative/where-to-buy.html" style="border-color:#E8A5A5;background:linear-gradient(135deg,#FFF5F4,#FFFFFF);"><div class="card-title">🎁 英德文创手信怎么买？英造社冰箱贴、曹主娘娘周边与购买渠道</div><div class="card-desc">央视《山水间的家》出镜的本土品牌，盘点文峰塔金属冰箱贴（参考 ¥35）、银奖书签与 4 处线下购买门店。</div><div class="card-meta"><span class="card-tag tag-hot">本土品牌</span><span class="card-tag tag-guide">伴手礼推荐</span>英造社 · 官方小程序与新华书店有售</div></a><a class="content-card" href="/guide/dongtian-vs-fenglin.html"><div class="card-title">洞天仙境 vs 峰林晓镇：英西两大景点到底去哪个？</div><div class="card-desc">门票、二次消费、游玩时长、主理人真实评分与顺路串联对比。</div><div class="card-meta"><span class="card-tag tag-hot">新专题</span><span class="card-tag tag-guide">英西对比</span>英造社 · 英德美食猫整理</div></a><a class="content-card" href="/guide/where-to-stay.html"><div class="card-title">英德住哪里最方便？按行程选区域的决策指南</div><div class="card-desc">市区、英西、奥园、横石塘茶园、连江口各片区住宿优缺点全拆解。</div><div class="card-meta"><span class="card-tag tag-hot">住宿决策</span><span class="card-tag tag-guide">住哪里</span>英造社 · 英德美食猫整理</div></a><a class="content-card" href="/guide/yinghong-grade-guide.html"><div class="card-title">英红九号等级怎么分？金毫、金毛毫与口粮茶对照</div><div class="card-desc">依据地方标准 DB4418/T 0001—2018 梳理等级、采摘标准与价位。</div><div class="card-meta"><span class="card-tag tag-hot">买茶指南</span><span class="card-tag tag-guide">英红九号</span>英造社 · 英德美食猫整理</div></a><a class="content-card" href="/guide/yingde-no-car-2days.html"><div class="card-title">不自驾玩转英德 2 天 1 夜：高铁+中巴+打车实操</div><div class="card-desc">城西客运站去九龙 6 班时刻、23 元票价与换乘细节全部写明。</div><div class="card-meta"><span class="card-tag tag-hot">实用工具</span><span class="card-tag tag-guide">不自驾</span>英造社 · 英德美食猫整理</div></a>
 <a class="content-card" href="/reader/celebrities-office.html#su-shi"><div class="card-title">苏轼在英州 · 《普及读本》原文传记与诗作</div><div class="card-desc">两度入粤过英州，吟咏英石、题留南山、作何公桥铭——摘自《普及读本》第四章第一节原文，附原书碧落洞图照。</div><div class="card-meta"><span class="card-tag tag-hot">新书上线</span><span class="card-tag tag-guide">名人原文</span>《普及读本》原文库</div></a>
 <a class="content-card" href="/reader/chronicle.html"><div class="card-title">英德大事记时间轴（先秦—1949年）</div><div class="card-desc">《普及读本》附录全录365条大事记，按朝代分组，支持关键词与朝代筛选，一页读懂英德千年建制沿革与历史大事件。</div><div class="card-meta"><span class="card-tag tag-new">原文全录</span><span class="card-tag tag-guide">历史时间轴</span>《普及读本》原文库</div></a>
 <a class="content-card" href="/tea/">
@@ -717,9 +841,9 @@ body {
 <!-- About Strip -->
 <section class="about-strip">
 <h3>关于英造社</h3>
-<p>英造社是英德本土文旅与历史文化内容品牌，由小红书/微信创作者「英德美食猫」主理，专注本地人视角的英德吃喝玩乐攻略、英德红茶风物与本土历史文献整理。</p>
+<p>英造社是英德首个本土原创文创品牌（英德礼物），团队成员来自英德市民间文艺家协会与新媒体协会，作品曾出镜央视《山水间的家》并获市级文创设计银奖。本站由创作者「英德美食猫」主理，同步运营英德旅游攻略、《普及读本》原文库与原创文创品牌。</p>
 <div class="social">
-<a class="social-wechat" href="javascript:void(0)">微信：英德美食猫</a>
+<span style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:20px;font-size:14px;font-weight:500;background:#EDF5EC;color:#5B8C5A;cursor:default;">💬 微信搜索：英德美食猫</span>
 <a class="social-xiaohongshu" href="https://www.xiaohongshu.com/user/profile/622ab69a0000000010008c06" rel="noopener" target="_blank">小红书：英德美食猫</a>
 </div>
 </section>
