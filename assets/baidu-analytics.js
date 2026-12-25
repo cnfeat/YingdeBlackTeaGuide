@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var BAIDU_ID = ''; // ← 在这里填入百度统计站点 ID（hm.js? 后面的 32 位字符串）
+  var BAIDU_ID = '0c56d24d87324c8bfeb934ed675f5bcc'; // 百度统计站点 ID（hm.js? 后面的 32 位字符串）
 
   window._hmt = window._hmt || [];
 
