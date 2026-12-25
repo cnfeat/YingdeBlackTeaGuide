@@ -25,7 +25,7 @@
       }
     } catch (e) {}
     try {
-      if (typeof window.__ga4Track === 'function') window.__ga4Track(category, action, label || '');
+      if (typeof window.__gtmTrack === 'function') window.__gtmTrack(category, action, label || '');
     } catch (e) {}
   }
 
